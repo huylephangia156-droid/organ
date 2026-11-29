@@ -1,0 +1,2162 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OGANESSON (Og - 118) — Hạt Nhân Siêu Nặng ²⁹⁴Og &amp; Hiệu Ứng Tương Đối Tính Cuối Chu Kỳ 7</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#020617',
+                        },
+                        og118: {
+                            violet: '#a855f7',
+                            cyan: '#06b6d4',
+                            emerald: '#10b981',
+                            amber: '#f59e0b',
+                        }
+                    },
+                    boxShadow: {
+                        'og-violet': '0 0 28px rgba(168, 85, 247, 0.34), 0 0 56px rgba(6, 182, 212, 0.22)',
+                        'og-cyan': '0 0 28px rgba(6, 182, 212, 0.34), 0 0 56px rgba(16, 185, 129, 0.22)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Nền lưới chấm 48px tinh tế chuẩn Scientific Glassmorphism trên slate-950 */
+        .scientific-grid {
+            background-color: #020617;
+            background-image: radial-gradient(rgba(168, 85, 247, 0.20) 1.1px, transparent 1.1px),
+                              radial-gradient(rgba(6, 182, 212, 0.14) 1px, transparent 1px);
+            background-size: 48px 48px;
+            background-position: 0 0, 24px 24px;
+        }
+
+        /* Thẻ kính mờ bán trong suốt */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .glass-card-xl {
+            background: rgba(15, 23, 42, 0.78);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        /* Huy hiệu Og-118 gradient tím -> lục lam điện -> ngọc lục bảo */
+        .og-badge-grad {
+            background: linear-gradient(135deg, #a855f7, #06b6d4, #10b981);
+        }
+    </style>
+</head>
+<body class="scientific-grid text-slate-200 font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200 overflow-x-hidden">
+
+    <!-- Các vầng sáng nền tím, lục lam điện và ngọc lục bảo -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-44 -left-44 w-[32rem] h-[32rem] bg-purple-500/14 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-44 w-[36rem] h-[36rem] bg-cyan-500/12 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/4 w-[28rem] h-[28rem] bg-emerald-500/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- 1. THANH ĐIỀU HƯỚNG DÍNH PHÍA TRÊN (#top) -->
+    <nav id="top" class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/85 border-b border-purple-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Huy hiệu Og-118 · OGANESSON -->
+                <a href="#top" class="flex items-center gap-3 group flex-shrink-0">
+                    <span class="og-badge-grad w-10 h-9 rounded-xl flex items-center justify-center text-slate-950 font-mono font-extrabold text-sm tracking-tight shadow-og-violet group-hover:scale-105 transition-transform">
+                        Og
+                    </span>
+                    <div class="flex flex-col">
+                        <span class="font-bold tracking-wider text-white text-sm sm:text-base leading-none">
+                            Og-118 · OGANESSON
+                        </span>
+                        <span class="text-[10px] font-mono text-cyan-300 tracking-widest mt-0.5">
+                            Chu kỳ 7 · Nhóm 18 · Nguyên tố siêu nặng 7p⁶
+                        </span>
+                    </div>
+                </a>
+
+                <!-- 6 liên kết điều hướng cuộn mượt -->
+                <div class="hidden lg:flex items-center space-x-5 text-sm font-medium text-slate-300">
+                    <a href="#overview" class="hover:text-purple-300 transition-colors">Tổng quan</a>
+                    <a href="#atom" class="hover:text-cyan-300 transition-colors">Nguyên tử</a>
+                    <a href="#history" class="hover:text-emerald-300 transition-colors">Lịch sử &amp; Phổ</a>
+                    <a href="#lab" class="hover:text-amber-300 transition-colors">Phòng thí nghiệm</a>
+                    <a href="#applications" class="hover:text-purple-300 transition-colors">Ứng dụng</a>
+                    <a href="#quiz" class="hover:text-cyan-300 transition-colors">Câu hỏi</a>
+                </div>
+
+                <!-- Huy hiệu trạng thái nhanh -->
+                <div class="flex items-center">
+                    <a href="#lab" class="px-3.5 py-1.5 rounded-xl bg-purple-500/15 border border-purple-400/40 text-purple-200 hover:bg-purple-500/25 hover:shadow-og-violet transition-all flex items-center gap-1.5 text-xs sm:text-sm font-mono font-bold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Z = 118 · ²⁹⁴Og · 7p⁶</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO & TỔNG QUAN (#overview) -->
+    <header id="overview" class="relative z-10 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/80 scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Cột trái: Huy hiệu, H1, tổng quan & dải 6 chỉ số -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-purple-500/35 text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                        <span class="text-purple-200">Chu kỳ 7 · Nhóm 18 · Nguyên tố siêu nặng 7p⁶ (Z = 118)</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-emerald-300">²⁴⁹Cf + ⁴⁸Ca • JINR Dubna &amp; LLNL</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        <span>Oganesson (Og - 118)</span>
+                        <span class="block text-xl sm:text-2xl lg:text-3xl font-bold mt-2 bg-clip-text text-transparent bg-gradient-to-r from-purple-300 via-cyan-300 to-emerald-300">
+                            Hạt nhân siêu nặng ²⁹⁴Og &amp; hiệu ứng tương đối tính cuối Chu kỳ 7
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300/95 text-base sm:text-lg max-w-3xl leading-relaxed">
+                        <strong class="text-white">Oganesson (Og, Z = 118)</strong> là nguyên tố nặng nhất được biết đến trên bảng tuần hoàn (khối lượng chuẩn <span class="font-mono text-cyan-300">[294] u</span>), xếp ở cuối Chu kỳ 7, Nhóm 18 với cấu hình electron dự đoán <span class="font-mono text-purple-300">[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶</span> (phân bố 7 lớp <span class="font-mono text-white">2, 8, 18, 32, 32, 18, 8</span>). Đồng vị <strong class="text-cyan-300">²⁹⁴Og</strong> có chu kỳ bán rã <span class="font-mono text-emerald-300">t₁/₂ ≈ 0,7 ms</span>, phân rã alpha (α) và phân hạch tự phát (<span class="font-mono text-amber-300">SF</span>), được tổng hợp qua phản ứng <span class="font-mono text-white">²⁴⁹Cf + ⁴⁸Ca</span> tại <strong class="text-purple-300">JINR Dubna</strong> và <strong class="text-cyan-300">LLNL</strong>, và chính thức mang tên <strong class="text-white">oganesson</strong> ngày <strong class="text-emerald-300">28/11/2016</strong> vinh danh nhà vật lý hạt nhân <strong class="text-white">Yuri Oganessian</strong>. Nhờ tương tác spin–quỹ đạo và hiệu ứng tương đối tính mạnh, các tính toán lý thuyết dự đoán Og có xu hướng giống chất rắn hơn và có tính phản ứng bất thường so với các khí hiếm nhẹ hơn.
+                    </p>
+
+                    <!-- Nút điều hướng nhanh -->
+                    <div class="flex flex-wrap gap-4 pt-1">
+                        <a href="#atom" class="px-6 py-3.5 rounded-xl og-badge-grad text-slate-950 font-bold text-sm sm:text-base shadow-og-violet hover:scale-[1.02] transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/>
+                            </svg>
+                            <span>Mô Hình Nguyên Tử ²⁹⁴Og</span>
+                        </a>
+                        <a href="#lab" class="px-6 py-3.5 rounded-xl glass-card border border-cyan-400/45 hover:border-cyan-400 text-cyan-200 font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4 text-emerald-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M9 3h6"/><path d="M10 9V3"/><path d="M14 9V3"/><path d="M10 9l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9"/>
+                            </svg>
+                            <span>Phòng Thí Nghiệm ²⁴⁹Cf + ⁴⁸Ca &amp; Chuỗi α</span>
+                        </a>
+                    </div>
+
+                    <!-- Dải 6 chỉ số -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-4">
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-purple-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Số hiệu &amp; Khối lượng</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-purple-300 mt-1.5">Z = 118 · [294] u</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Chu kỳ 7 · Nhóm 18</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-cyan-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Cấu hình dự đoán</div>
+                            <div class="text-[10px] font-mono font-extrabold text-cyan-300 mt-1.5">[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶</div>
+                            <div class="text-[10px] text-purple-300 mt-0.5">Vỏ: 2,8,18,32,32,18,8</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-emerald-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Nhiệt độ nóng chảy (dự đoán)</div>
+                            <div class="text-[11px] font-mono font-extrabold text-emerald-300 mt-1.5">~325 K (~52 °C)</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Mô hình tương đối tính</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-amber-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Khối lượng riêng (tính toán)</div>
+                            <div class="text-[11px] font-mono font-extrabold text-amber-300 mt-1.5">~7,2 g/cm³ (rắn)</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Độ phân cực lớn</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-cyan-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Đồng vị chính ²⁹⁴Og</div>
+                            <div class="text-[11px] font-mono font-extrabold text-cyan-300 mt-1.5">t₁/₂ ≈ 0,7 ms</div>
+                            <div class="text-[10px] text-cyan-200/80 mt-0.5">118 proton + 176 neutron</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-purple-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Phân rã đặc trưng</div>
+                            <div class="text-[11px] font-mono font-extrabold text-purple-300 mt-1.5">Alpha (α) &amp; SF</div>
+                            <div class="text-[10px] text-emerald-200/80 mt-0.5">²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ô nguyên tố tương tác · Og - 118 -->
+                <div class="lg:col-span-4 flex justify-center lg:justify-end">
+                    <div id="og118PeriodicTile" role="button" tabindex="0"
+                        title="Ô nguyên tố tương tác · Og - 118 — Nhấp để đổi góc nhìn giữa Khí hiếm 7p⁶ và Tổng hợp ²⁴⁹Cf + ⁴⁸Ca"
+                        class="relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card-xl border-2 border-purple-400/65 shadow-og-violet transition-all duration-500 hover:scale-[1.02]">
+
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Ô nguyên tố tương tác · Og - 118</div>
+                                <span id="tileZ118" class="font-mono text-4xl font-extrabold text-purple-300 transition-colors">118</span>
+                            </div>
+                            <div class="text-right">
+                                <span id="tileBadge118" class="inline-block px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-200 font-mono text-[10px] border border-purple-400/40 transition-all">
+                                    Siêu nặng 7p⁶ &amp; Nhóm 18 · Tương đối tính mạnh
+                                </span>
+                                <div class="text-xs font-mono text-slate-400 mt-1.5">[294] • 2, 8, 18, 32, 32, 18, 8</div>
+                            </div>
+                        </div>
+
+                        <div class="my-5 text-center">
+                            <div id="tileSymbol118" class="text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-purple-200 to-cyan-300 drop-shadow-[0_0_20px_rgba(168,85,247,0.65)] transition-all duration-500">
+                                Og
+                            </div>
+                            <div class="text-xl font-bold tracking-widest text-white uppercase mt-1.5">
+                                Oganesson
+                            </div>
+                            <div id="tileSub118" class="text-xs font-mono text-cyan-300 mt-1">
+                                [294] u • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶ • 7 lớp (2,8,18,32,32,18,8)
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-2xl bg-slate-950/90 border border-slate-800/90 space-y-1.5 text-[11px] font-mono">
+                            <div class="flex justify-between">
+                                <span id="tileKey1Label" class="text-slate-400">Lớp hóa trị 7p⁶:</span>
+                                <span id="tileKey1Val" class="text-purple-300 font-bold">(7p₁/₂)² (7p₃/₂)⁴</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span id="tileKey2Label" class="text-slate-400">Bán rã &amp; Pha dự đoán:</span>
+                                <span id="tileKey2Val" class="text-emerald-300 font-bold">²⁹⁴Og ≈ 0,7 ms • Rắn (~52 °C)</span>
+                            </div>
+                            <div id="tileSummary118" class="text-slate-300 font-sans pt-1 border-t border-slate-800/70">
+                                Khí hiếm nặng nhất Chu kỳ 7 với tách spin–quỹ đạo lớn và mật độ electron làm mờ ranh giới lớp vỏ.
+                            </div>
+                        </div>
+
+                        <div class="mt-3 flex items-center justify-between gap-2">
+                            <button type="button" id="toggleOg118TileBtn"
+                                class="w-full py-2 px-3 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/40 text-cyan-200 font-mono text-[11px] font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer">
+                                <svg class="w-3.5 h-3.5 text-emerald-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+                                </svg>
+                                <span id="toggleOg118TileLabel">Đổi góc nhìn: Khí hiếm 7p⁶ ↔ Tổng hợp ²⁴⁹Cf + ⁴⁸Ca</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-24">
+
+        <!-- 3. MÔ HÌNH NGUYÊN TỬ & HẠT NHÂN ²⁹⁴Og TƯƠNG TÁC (#atom) -->
+        <section id="atom" class="scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full og-badge-grad shadow-og-violet"></span>
+                        Mô hình nguyên tử &amp; hạt nhân ²⁹⁴Og
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Hạt nhân <span class="text-purple-300 font-mono">²⁹⁴Og</span> gồm <span class="text-purple-400 font-mono">118 proton</span> và <span class="text-slate-200 font-mono">176 neutron</span> dao động tại tâm, bao quanh bởi <span class="text-cyan-300 font-mono">118 electron</span> trên 7 lớp vỏ (<span class="font-mono text-white">K:2, L:8, M:18, N:32, O:32, P:18, Q:8</span>), nhấn mạnh các phân lớp bên trong <span class="font-mono text-cyan-300">5f¹⁴</span>, <span class="font-mono text-emerald-300">6d¹⁰</span> và lớp ngoài <span class="font-mono text-amber-300">7s² / 7p⁶</span> (tách spin–quỹ đạo <span class="font-mono text-purple-300">7p₁/₂</span> so với <span class="font-mono text-cyan-300">7p₃/₂</span>).
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-300 glass-card px-3.5 py-2 rounded-xl border border-slate-800">
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-purple-400 inline-block"></span> Proton (118)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 inline-block"></span> Neutron (176)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-cyan-400 inline-block shadow-[0_0_8px_#06b6d4]"></span> Lớp Q: 7s² 7p⁶ (118 e⁻)</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 glass-card border border-slate-800 rounded-3xl p-4 sm:p-6">
+                <!-- Khung Canvas Nguyên tử Og-294 -->
+                <div class="lg:col-span-7 relative rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center min-h-[450px] sm:min-h-[540px]" id="og118-atom-wrapper">
+                    <canvas id="og118AtomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- HUD thông tin nguyên tử -->
+                    <div class="absolute top-3 left-3 pointer-events-none font-mono text-[11px] sm:text-xs bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 space-y-0.5 max-w-[92%]">
+                        <div class="text-slate-300">HẠT NHÂN: <span class="text-purple-300">²⁹⁴Og (118p + 176n) • t₁/₂ ≈ 0,7 ms</span></div>
+                        <div id="og118PulseHud" class="text-cyan-300">CẤU HÌNH: [Rn] 5f¹⁴ 6d¹⁰ 7s² (7p₁/₂)² (7p₃/₂)⁴ • SẴN SÀNG PHÁT XUNG α (⁴He²⁺) &amp; γ</div>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển & kiểm tra 7 lớp vỏ (K → Q) -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-4 bg-slate-900/90 p-5 rounded-2xl border border-slate-800">
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2.5">
+                            <h3 class="font-bold text-white text-base sm:text-lg flex items-center gap-2">
+                                <svg class="w-4 h-4 text-purple-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
+                                </svg>
+                                <span>Điều Khiển ²⁹⁴Og</span>
+                            </h3>
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <button type="button" id="og118AlphaGammaBtn"
+                                    class="px-2.5 py-1.5 rounded-xl bg-emerald-500/20 border border-emerald-400/45 text-emerald-200 font-mono text-[11px] font-bold hover:bg-emerald-500/30 transition-all flex items-center gap-1 cursor-pointer">
+                                    <svg class="w-3.5 h-3.5 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                                    </svg>
+                                    <span>Phát xung α (⁴He²⁺) &amp; γ</span>
+                                </button>
+                                <button type="button" id="og118PlayPauseBtn"
+                                    class="px-3 py-1.5 rounded-xl bg-purple-500/20 border border-purple-400/40 text-purple-200 font-mono text-xs font-bold hover:bg-purple-500/30 transition-all cursor-pointer">
+                                    Tạm dừng
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Thanh trượt tốc độ quỹ đạo (0.2x đến 2.5x) -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <label for="og118SpeedSlider" class="text-slate-300 font-medium">Tốc độ quay quỹ đạo electron</label>
+                                <span id="og118SpeedValue" class="font-mono text-purple-300 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="og118SpeedSlider" min="0.2" max="2.5" step="0.1" value="1"
+                                class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-purple-400">
+                        </div>
+
+                        <!-- Chuyển đổi phép chiếu 2D Phẳng / 3D Không gian -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Phép chiếu không gian quỹ đạo</div>
+                                <div class="text-[11px] text-slate-400">Chuyển đổi mặt phẳng 2D hoặc nghiêng 3D</div>
+                            </div>
+                            <button type="button" id="toggleOg1183DBtn"
+                                class="px-3 py-1 rounded-lg bg-cyan-500/20 border border-cyan-400/40 text-cyan-200 font-mono text-xs font-bold hover:bg-cyan-500/30 transition-all cursor-pointer">
+                                Chế độ: 3D Không gian
+                            </button>
+                        </div>
+
+                        <!-- Bật/tắt đường quỹ đạo -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Hiển thị 7 quỹ đạo lớp vỏ</div>
+                                <div class="text-[11px] text-slate-400">K, L, M, N, O, P, Q (118 electron)</div>
+                            </div>
+                            <button type="button" id="toggleOg118OrbitsBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-purple-500 transition-colors duration-200">
+                                <span id="toggleOg118OrbitsKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Nhấn mạnh phân lớp 5f¹⁴, 6d¹⁰, 7s² & 7p⁶ -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Nhấn mạnh 5f¹⁴, 6d¹⁰ &amp; 7s² / 7p⁶</div>
+                                <div class="text-[11px] text-slate-400">Làm nổi bật phân lớp trong &amp; tách 7p₁/₂ / 7p₃/₂</div>
+                            </div>
+                            <button type="button" id="toggleOg118RelEmphasisBtn"
+                                class="px-3 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-mono text-xs font-bold hover:bg-emerald-500/30 transition-all cursor-pointer">
+                                7p⁶: Bật
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bảng kiểm tra 7 lớp vỏ tương tác (K, L, M, N, O, P, Q) -->
+                    <div class="p-3.5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2">
+                        <div class="flex justify-between items-center text-xs font-mono">
+                            <span class="text-slate-400 uppercase">Kiểm tra 7 lớp vỏ (nhấp K → Q)</span>
+                            <span class="text-cyan-300 font-bold">5f¹⁴ 6d¹⁰ 7s² 7p⁶ • 118 e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-4 sm:grid-cols-7 gap-1 text-center font-mono">
+                            <button type="button" data-og-shell="K"
+                                class="og-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-purple-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">K (n=1)</div>
+                                <div class="text-xs font-bold text-white">2</div>
+                            </button>
+                            <button type="button" data-og-shell="L"
+                                class="og-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-purple-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">L (n=2)</div>
+                                <div class="text-xs font-bold text-white">8</div>
+                            </button>
+                            <button type="button" data-og-shell="M"
+                                class="og-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-purple-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">M (n=3)</div>
+                                <div class="text-xs font-bold text-white">18</div>
+                            </button>
+                            <button type="button" data-og-shell="N"
+                                class="og-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-purple-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">N (n=4)</div>
+                                <div class="text-xs font-bold text-white">32</div>
+                            </button>
+                            <button type="button" data-og-shell="O"
+                                class="og-shell-item p-1.5 rounded-lg bg-cyan-950/65 border border-cyan-400/50 hover:border-cyan-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-cyan-300">O (5f¹⁴)</div>
+                                <div class="text-xs font-bold text-cyan-200">32</div>
+                            </button>
+                            <button type="button" data-og-shell="P"
+                                class="og-shell-item p-1.5 rounded-lg bg-emerald-950/65 border border-emerald-400/50 hover:border-emerald-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-emerald-300">P (6d¹⁰)</div>
+                                <div class="text-xs font-bold text-emerald-200">18</div>
+                            </button>
+                            <button type="button" data-og-shell="Q"
+                                class="og-shell-item p-1.5 rounded-lg bg-purple-950/85 border-2 border-purple-400 transition-all cursor-pointer">
+                                <div class="text-[9px] text-purple-300">Q (7s²7p⁶)</div>
+                                <div class="text-xs font-bold text-purple-200">8</div>
+                            </button>
+                        </div>
+                        <div id="og118ShellDetail" class="text-[11px] text-slate-300 font-sans pt-1 bg-slate-900/70 p-2.5 rounded-xl border border-slate-800/80">
+                            <strong class="text-purple-300 font-mono">Lớp Q (n=7 • 8 e⁻ — 7s² (7p₁/₂)² (7p₃/₂)⁴):</strong> Phân lớp hóa trị ngoài cùng của Og-118 chịu tách spin–quỹ đạo rất lớn: <span class="font-mono text-purple-300">7p₁/₂</span> nằm sâu hơn và co chặt, còn <span class="font-mono text-cyan-300">7p₃/₂</span> mở rộng hơn, tạo độ phân cực cao và làm mờ ranh giới vỏ electron.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. LỊCH SỬ PHÁT HIỆN & BIỂU ĐỒ PHỔ / NĂNG LƯỢNG TƯƠNG TÁC (#history) -->
+        <section id="history" class="scroll-mt-20 space-y-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Lịch sử phát hiện 2002 tại FLNR JINR Dubna & LLNL, công nhận IUPAC/IUPAP & đặt tên 28/11/2016 -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-purple-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center text-purple-300">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Tổng Hợp 2002 (FLNR JINR Dubna &amp; LLNL) • Tên Gọi 28/11/2016</h2>
+                                <p class="text-xs font-mono text-slate-400">²⁴⁹Cf + ⁴⁸Ca • IUPAC/IUPAP • Vinh danh Yuri Oganessian</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm text-slate-300 leading-relaxed">
+                            <p>
+                                Năm <strong class="text-cyan-300">2002</strong>, đội ngũ hợp tác giữa <strong class="text-purple-300">Phòng thí nghiệm Phản ứng Hạt nhân Flerov (FLNR) thuộc JINR Dubna</strong> và <strong class="text-emerald-300">Phòng thí nghiệm Quốc gia Lawrence Livermore (LLNL)</strong> đã báo cáo quan sát đầu tiên về nguyên tố 118 (<span class="font-mono text-cyan-300">²⁹⁴Og</span>) bằng cách bắn phá bia <span class="font-mono text-amber-300">²⁴⁹Cf</span> bằng chùm ion <span class="font-mono text-cyan-300">⁴⁸Ca</span>, tiếp nối bởi các lần quan sát xác nhận sau đó.
+                            </p>
+                            <p>
+                                Sau thẩm định của Ủy ban Hỗn hợp <strong class="text-white">IUPAC/IUPAP</strong>, phát hiện nguyên tố 118 được công nhận chính thức; ngày <strong class="text-emerald-300">28/11/2016</strong>, IUPAC phê chuẩn tên gọi <strong class="text-white">oganesson (Og)</strong> nhằm vinh danh <strong class="text-purple-300">Yuri Oganessian</strong> — nhà vật lý hạt nhân tiên phong góp phần đặt nền móng cho các phản ứng hợp hạch với chùm <span class="font-mono text-cyan-300">⁴⁸Ca</span> để tổng hợp các nguyên tố siêu nặng.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-purple-950/35 border border-purple-400/25 text-xs text-purple-200 flex items-center gap-2.5">
+                        <svg class="w-4 h-4 text-cyan-300 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+                        </svg>
+                        <span><strong>Dấu vết ²⁹⁴Og:</strong> Chu kỳ bán rã ngắn cỡ <span class="font-mono text-cyan-300">t₁/₂ ≈ 0,7 ms</span> với phân rã α tạo <span class="font-mono text-purple-300">²⁹⁰Lv</span> (cùng nhánh phân hạch tự phát SF).</span>
+                    </div>
+                </div>
+
+                <!-- Bảng thông số hạt nhân & tương đối tính của Oganesson -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-cyan-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-300">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Thông Số Hạt Nhân &amp; Dự Đoán Nhóm 18</h2>
+                                <p class="text-xs font-mono text-slate-400">Chu kỳ 7 • Khối p • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Số hiệu &amp; Khối lượng chuẩn</span>
+                                <span class="font-mono font-bold text-purple-300">Z = 118 · [294] u</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Cấu hình electron dự đoán</span>
+                                <span class="font-mono font-bold text-cyan-300">[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶ (2,8,18,32,32,18,8)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Nhiệt độ nóng chảy &amp; Khối lượng riêng</span>
+                                <span class="font-mono font-bold text-emerald-300">~325 K (~52 °C) • ρ ~7,2 g/cm³ (rắn)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Đồng vị chính ²⁹⁴Og</span>
+                                <span class="font-mono font-bold text-amber-300">118p + 176n • t₁/₂ ≈ 0,7 ms</span>
+                            </li>
+                            <li class="flex justify-between py-2">
+                                <span class="text-slate-400">Phân rã &amp; Tương tác spin–quỹ đạo</span>
+                                <span class="font-mono font-bold text-purple-200">Alpha (α) &amp; SF • Tách 7p₁/₂ – 7p₃/₂ lớn</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-5 pt-3 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between font-mono">
+                        <span>Nhóm 18 (He, Ne, Ar, Kr, Xe, Rn, Og)</span>
+                        <span class="text-cyan-300">9,5–12,5 MeV &amp; Tiết diện ²⁴⁹Cf + ⁴⁸Ca</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 tab tương tác & Biểu đồ phân bố năng lượng phân rã & tiết diện phản ứng 249Cf + 48Ca -->
+            <div class="rounded-3xl glass-card border border-purple-500/30 p-6 sm:p-8 shadow-og-violet space-y-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-cyan-300">4 Góc nhìn tương tác &amp; Biểu đồ phân bố năng lượng phân rã &amp; tiết diện phản ứng ²⁴⁹Cf + ⁴⁸Ca</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Biểu Đồ Phân Bố Năng Lượng Phân Rã &amp; Tiết Diện Phản Ứng ²⁴⁹Cf + ⁴⁸Ca
+                        </h3>
+                    </div>
+
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnOgTab0"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-purple-400 text-slate-950 transition-all cursor-pointer">
+                            Og⁰ (7p⁶ dự đoán)
+                        </button>
+                        <button type="button" id="btnOgTabIon"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer">
+                            Og²⁺ / Og⁴⁺ (Lý thuyết)
+                        </button>
+                        <button type="button" id="btnOgTab294"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-emerald-300 hover:text-white transition-all cursor-pointer">
+                            ²⁹⁴Og (t₁/₂ ≈ 0,7 ms)
+                        </button>
+                        <button type="button" id="btnOgTabSpinOrbit"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer">
+                            Tương tác spin–quỹ đạo
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Cột thông tin chi tiết tab đang chọn -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span id="ogStateSwatch" class="w-6 h-6 rounded-full bg-purple-400 shadow-[0_0_16px_rgba(168,85,247,0.85)] flex-shrink-0 transition-all"></span>
+                            <span id="ogStateBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/40 text-purple-200 font-mono text-xs font-bold">
+                                Og⁰ (7p⁶ dự đoán) • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶
+                            </span>
+                        </div>
+
+                        <h4 id="ogStateTitle" class="text-xl font-bold text-white">
+                            Nguyên Tử Trung Hòa Og⁰ — Độ Phân Cực Cao &amp; Xu Hướng Rắn
+                        </h4>
+
+                        <p id="ogStateDesc" class="text-sm text-slate-300 leading-relaxed">
+                            Trong nguyên tử <strong class="text-purple-300">Og⁰</strong>, độ phân cực lưỡng cực lớn và tương tác van der Waals mạnh khiến các mô hình dự đoán nhiệt độ nóng chảy khoảng <strong class="font-mono text-emerald-300">~325 K (~52 °C)</strong> và khối lượng riêng pha rắn khoảng <strong class="font-mono text-cyan-300">~7,2 g/cm³</strong>, khác biệt rõ rệt so với khí hiếm nhẹ hơn.
+                        </p>
+
+                        <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-1.5 text-xs font-mono">
+                            <div class="text-slate-400">Thông số nổi bật:</div>
+                            <div id="ogStateHighlight" class="text-purple-300 font-bold text-sm">T_nc dự đoán ~325 K (~52 °C) • ρ ~7,2 g/cm³</div>
+                            <div id="ogStateNote" class="text-slate-400 font-sans pt-1">
+                                Mật độ electron lan tỏa quanh vỏ ngoài làm giảm tính khu trú vỏ đặc trưng của khí hiếm nhẹ.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biểu đồ Canvas tương tác (9,5–12,5 MeV & Tiết diện phản ứng ²⁴⁹Cf + ⁴⁸Ca) -->
+                    <div class="lg:col-span-7 rounded-2xl bg-slate-950 border border-slate-800 p-4 sm:p-5 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div id="ogChartHeaderTitle" class="text-xs font-mono font-bold text-white">
+                                    BIỂU ĐỒ PHÂN BỐ NĂNG LƯỢNG PHÂN RÃ &amp; TIẾT DIỆN PHẢN ỨNG ²⁴⁹Cf + ⁴⁸Ca — Og⁰
+                                </div>
+                                <div id="ogSpecHoverReadout" class="text-[11px] font-mono text-cyan-300 mt-0.5">
+                                    Di chuột qua biểu đồ để xem đường gióng chữ thập, năng lượng (9,5–12,5 MeV) &amp; hồ sơ tiết diện tương đối
+                                </div>
+                            </div>
+                            <span id="ogSpecModeTag" class="px-2.5 py-1 rounded-lg bg-purple-500/15 border border-purple-400/35 text-purple-200 font-mono text-[11px] self-start sm:self-auto">
+                                9,5–12,5 MeV • Og⁰
+                            </span>
+                        </div>
+                        <canvas id="ogSpectrumCanvas" class="w-full h-56 sm:h-64 block cursor-crosshair"></canvas>
+                        <div class="flex flex-wrap justify-between text-[11px] font-mono text-slate-400 pt-1">
+                            <span id="ogCurveLegend" class="text-purple-300 font-bold">● Đường liền: Hồ sơ chính (%) • Đường đứt: Nhánh đối chiếu / Tiết diện ²⁴⁹Cf + ⁴⁸Ca</span>
+                            <span class="text-cyan-300">● Trục X: 9,5–12,5 MeV • Trục Y: Cường độ / Tiết diện tương đối (%)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PHÒNG THÍ NGHIỆM KHOA HỌC HAI CHẾ ĐỘ (#lab) -->
+        <section id="lab" class="scroll-mt-20">
+            <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-purple-950/35 glass-card-xl border border-purple-500/35 p-6 sm:p-10 shadow-og-violet">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-950/90 border border-purple-400/40 text-purple-200 text-xs font-mono mb-2.5">
+                            <span>PHÒNG THÍ NGHIỆM KHOA HỌC OGANESSON (Og - 118)</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white">
+                            Tổng Hợp ²⁴⁹Cf + ⁴⁸Ca &amp; Tiết Diện (pb) | Chuỗi Phân Rã α &amp; So Sánh Nhóm 18
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-1.5">
+                            Chuyển đổi giữa <strong class="text-purple-300">Chế độ A: Tổng hợp ²⁴⁹Cf + ⁴⁸Ca &amp; Tiết diện (pb)</strong> (điều chỉnh năng lượng chùm / kích thích <span class="font-mono text-cyan-300">242–260 MeV</span> để tính năng lượng kích thích <span class="font-mono text-emerald-300">E*</span>, xác suất sống sót, tiết diện phản ứng <span class="font-mono text-purple-300">~0,5–1,5 pb</span> và số sự kiện dự kiến qua nhiều tuần chiếu xạ) và <strong class="text-cyan-300">Chế độ B: Chuỗi phân rã α (²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl) &amp; So sánh Nhóm 18</strong> (chọn từng chặng phân rã alpha và đối chiếu bảng khí hiếm Nhóm 18 từ <span class="font-mono text-white">He, Ne, Ar, Kr, Xe, Rn</span> tới <span class="font-mono text-purple-300">Og</span>).
+                        </p>
+                    </div>
+
+                    <!-- Bộ chuyển đổi Chế độ A / Chế độ B -->
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnOgLabModeA"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-purple-400 text-slate-950 shadow-og-violet transition-all cursor-pointer">
+                            Chế độ A: Tổng hợp ²⁴⁹Cf + ⁴⁸Ca &amp; Tiết diện (pb)
+                        </button>
+                        <button type="button" id="btnOgLabModeB"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer">
+                            Chế độ B: Chuỗi phân rã α (²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl) &amp; So sánh Nhóm 18
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-stretch">
+                    <!-- Cột điều khiển & số đọc trực tiếp -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+
+                        <!-- Bảng điều khiển Chế độ A: Tổng hợp 249Cf + 48Ca & Tiết diện (pb) -->
+                        <div id="ogSynthesisPanel" class="bg-slate-950/90 p-5 rounded-2xl border border-purple-500/30 space-y-4">
+                            <div>
+                                <label for="ogChannelSelect" class="block text-sm font-semibold text-white mb-1.5">Chọn kênh phản ứng hợp hạch ²⁴⁹Cf + ⁴⁸Ca:</label>
+                                <select id="ogChannelSelect"
+                                    class="w-full p-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs sm:text-sm font-mono focus:outline-none focus:border-purple-400">
+                                    <option value="249cf_3n" selected>²⁴⁹Cf + ⁴⁸Ca → ²⁹⁴Og + 3n (E_chùm tối ưu ~250,5 MeV)</option>
+                                    <option value="249cf_4n">²⁴⁹Cf + ⁴⁸Ca → ²⁹³Og + 4n (E_chùm tối ưu ~256,0 MeV)</option>
+                                    <option value="249cf_2n">²⁴⁹Cf + ⁴⁸Ca → ²⁹⁵Og + 2n (E_chùm tối ưu ~246,0 MeV)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="ogBeamSlider" class="text-sm font-semibold text-white">Năng lượng chùm ion ⁴⁸Ca (242 – 260 MeV):</label>
+                                    <span id="ogBeamValue" class="text-xl font-mono font-extrabold text-cyan-300">250,5 MeV</span>
+                                </div>
+                                <input type="range" id="ogBeamSlider" min="242" max="260" step="0.5" value="250.5"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-cyan-400 via-purple-500 to-emerald-400 accent-white">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1">
+                                    <label for="ogWeeksSlider" class="text-xs font-semibold text-slate-300">Thời gian chiếu xạ tích lũy (1 – 12 tuần):</label>
+                                    <span id="ogWeeksValue" class="text-xs font-mono font-bold text-emerald-300">4 tuần</span>
+                                </div>
+                                <input type="range" id="ogWeeksSlider" min="1" max="12" step="1" value="4"
+                                    class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-emerald-400">
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-purple-950/25 border border-purple-400/25 text-xs text-slate-300 space-y-1.5 font-mono">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Năng lượng kích thích E*:</span>
+                                    <span id="ogExcitationReadout" class="text-cyan-300 font-bold">~31,8 MeV</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Xác suất sống sót:</span>
+                                    <span id="ogSurvivalReadout" class="text-emerald-300 font-bold">~10^(-18,4)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Tiết diện phản ứng (σ):</span>
+                                    <span id="ogCrossSectionReadout" class="text-purple-300 font-bold">~0,85 pb</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Sự kiện dự kiến sau chiếu xạ:</span>
+                                    <span id="ogEventsReadout" class="text-amber-300 font-bold">~4,2 sự kiện / 4 tuần</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bảng điều khiển Chế độ B: Chuỗi phân rã α (294Og -> 290Lv -> 286Fl) & So sánh Nhóm 18 -->
+                        <div id="ogDecayPanel" class="hidden bg-slate-950/90 p-5 rounded-2xl border border-cyan-500/35 space-y-4">
+                            <div>
+                                <label for="ogStepSelect" class="block text-sm font-semibold text-white mb-1.5">Chọn chặng trong chuỗi phân rã alpha ²⁹⁴Og:</label>
+                                <select id="ogStepSelect"
+                                    class="w-full p-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs sm:text-sm font-mono focus:outline-none focus:border-cyan-400">
+                                    <option value="step1" selected>Chặng 1: ²⁹⁴Og (Z=118, N=176, t₁/₂ ≈ 0,7 ms) → α + ²⁹⁰Lv</option>
+                                    <option value="step2">Chặng 2: ²⁹⁰Lv (Z=116, N=174) → α + ²⁸⁶Fl</option>
+                                    <option value="step3">Chặng 3: ²⁸⁶Fl (Z=114, N=172) → Phân hạch tự phát (SF) / α</option>
+                                </select>
+                            </div>
+
+                            <div id="ogDecayStepSummary" class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 text-xs font-mono space-y-1">
+                                <div class="text-cyan-300 font-bold">²⁹⁴Og (Z=118) → α (⁴He²⁺) + ²⁹⁰Lv (Z=116) • t₁/₂ ≈ 0,7 ms</div>
+                                <div class="text-[11px] text-slate-300 font-sans">
+                                    Hạt nhân ²⁹⁴Og giải phóng hạt alpha (E_α ≈ 11,65 MeV) chuyển sang ²⁹⁰Lv, tiếp tục chuỗi tới ²⁸⁶Fl.
+                                </div>
+                            </div>
+
+                            <!-- Bảng so sánh Nhóm 18: He, Ne, Ar, Kr, Xe, Rn, Og -->
+                            <div class="overflow-x-auto rounded-xl border border-slate-800">
+                                <table class="w-full text-left font-mono text-[11px]">
+                                    <thead class="bg-slate-900 text-slate-300 border-b border-slate-800">
+                                        <tr>
+                                            <th class="py-1.5 px-2">Ng.tố</th>
+                                            <th class="py-1.5 px-2">Vỏ ngoài</th>
+                                            <th class="py-1.5 px-2">Pha / Đặc trưng</th>
+                                            <th class="py-1.5 px-2">Tương phản tương đối tính</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-800/80 bg-slate-950/90 text-slate-300">
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-slate-200">He (2)</td>
+                                            <td class="py-1.5 px-2">1s²</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">Khí, trơ rất cao</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Hiệu ứng tương đối tính không đáng kể</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-slate-200">Ne (10)</td>
+                                            <td class="py-1.5 px-2">2s² 2p⁶</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">Khí, trơ hóa học</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Bán kính nhỏ, phân cực yếu</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-slate-200">Ar (18)</td>
+                                            <td class="py-1.5 px-2">3s² 3p⁶</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">Khí, khí quyển ~0,93%</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Tương tác van der Waals nhẹ</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-slate-200">Kr (36)</td>
+                                            <td class="py-1.5 px-2">4s² 4p⁶</td>
+                                            <td class="py-1.5 px-2 text-emerald-300">Khí, tạo hợp chất florua</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Bắt đầu xuất hiện hiệu ứng tương đối tính nhẹ</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-slate-200">Xe (54)</td>
+                                            <td class="py-1.5 px-2">5s² 5p⁶</td>
+                                            <td class="py-1.5 px-2 text-emerald-300">Khí, tạo XeF₂, XeF₄, XeO₃</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Năng lượng ion hóa giảm rõ so với He/Ne</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-amber-300">Rn (86)</td>
+                                            <td class="py-1.5 px-2">6s² 6p⁶</td>
+                                            <td class="py-1.5 px-2 text-amber-300">Khí phóng xạ α</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Co rút 6s, tách spin–quỹ đạo 6p đáng kể</td>
+                                        </tr>
+                                        <tr class="bg-purple-950/55">
+                                            <td class="py-1.5 px-2 font-extrabold text-purple-300">Og (118)</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">7s² 7p₁/₂² 7p₃/₂⁴</td>
+                                            <td class="py-1.5 px-2 text-emerald-300 font-bold">Dự đoán rắn (~52 °C)</td>
+                                            <td class="py-1.5 px-2 text-amber-200">Tách 7p mạnh, phân cực lớn, mờ vỏ</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Ghi chú tóm tắt chế độ -->
+                        <div id="og118LabNoteCard" class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                            <strong class="text-purple-300">Phản ứng ²⁴⁹Cf + ⁴⁸Ca:</strong> Chùm ion <span class="font-mono text-cyan-300">⁴⁸Ca</span> bắn phá bia <span class="font-mono text-amber-300">²⁴⁹Cf</span> tạo hạt nhân hợp thành kích thích <span class="font-mono text-purple-300">²⁹⁷Og*</span>; kênh bốc hơi neutron tạo <span class="font-mono text-emerald-300">²⁹⁴Og</span> có tiết diện siêu nhỏ (~0,5–1,5 pb) ở vùng năng lượng tối ưu.
+                        </div>
+                    </div>
+
+                    <!-- Cột Canvas mô phỏng thời gian thực -->
+                    <div class="lg:col-span-7 flex flex-col">
+                        <div class="relative flex-1 rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden min-h-[410px] sm:min-h-[460px]" id="og118-lab-wrapper">
+                            <canvas id="og118LabCanvas" class="w-full h-full block"></canvas>
+                            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap justify-between items-center gap-2 pointer-events-none bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 text-[11px] font-mono">
+                                <span id="og118LabLeftTag" class="text-purple-300">CHẾ ĐỘ A: TỔNG HỢP ²⁴⁹Cf + ⁴⁸Ca &amp; TIẾT DIỆN (pb)</span>
+                                <span id="og118LabRightTag" class="text-cyan-300">E_chùm: 242–260 MeV • ~0,5–1,5 pb</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Ý NGHĨA NGHIÊN CỨU & ỨNG DỤNG (#applications) & BÀI TRẮC NGHIỆM 3 CÂU HỎI (#quiz) -->
+        <section id="applications" class="scroll-mt-20 space-y-16">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full og-badge-grad shadow-og-violet"></span>
+                        Ý Nghĩa Nghiên Cứu &amp; Ứng Dụng Khoa Học Của Oganesson (Og - 118)
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Dù được tạo ra từng nguyên tử với thời gian sống cỡ mili-giây, Oganesson là chuẩn mực thực nghiệm và lý thuyết quan trọng ở cuối Chu kỳ 7.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Thẻ 1: Vật lý hạt nhân siêu nặng & đảo ổn định -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-purple-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center text-purple-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="3" x2="12" y2="8"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Vật lý hạt nhân siêu nặng &amp; đảo ổn định</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Chuỗi phân rã của <span class="font-mono text-cyan-300">²⁹⁴Og</span> (<span class="font-mono text-purple-300">118p + 176n</span>) kiểm chứng thế năng vỏ hạt nhân và định hướng tìm kiếm vùng <strong class="text-slate-200">đảo ổn định</strong> của các hạt nhân siêu nặng giàu neutron.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 2: Hiệu ứng tương đối tính & tách mức 7p1/2–7p3/2 -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-cyan-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Hiệu ứng tương đối tính &amp; tách mức 7p₁/₂–7p₃/₂</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Ở <span class="font-mono text-purple-300">Z = 118</span>, vận tốc electron gần ánh sáng làm tách mạnh mức <span class="font-mono text-purple-300">7p₁/₂</span> và <span class="font-mono text-cyan-300">7p₃/₂</span>, cung cấp mô hình chuẩn để kiểm nghiệm điện động lực học lượng tử và cấu trúc vỏ electron siêu nặng.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 3: Hóa lý thuyết cuối Chu kỳ 7 & liên kết Og–F -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-emerald-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Hóa lý thuyết cuối Chu kỳ 7 &amp; liên kết Og–F</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Các tính toán hóa học lượng tử khảo sát khả năng tạo liên kết <span class="font-mono text-emerald-300">Og–F</span>, ái lực electron dương và xu hướng rắn hóa của Og, thử thách khái niệm "khí hiếm trơ" truyền thống ở Nhóm 18.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 4: Kỹ thuật bia phóng xạ 249Cf, chùm ion 48Ca & dò chuỗi α -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-amber-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Kỹ thuật bia phóng xạ ²⁴⁹Cf, chùm ion ⁴⁸Ca &amp; dò chuỗi α</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Chế tạo bia <span class="font-mono text-amber-300">²⁴⁹Cf</span> tinh khiết, nguồn ion <span class="font-mono text-cyan-300">⁴⁸Ca</span> cường độ cao và hệ dò tương quan thời gian–vị trí bắt chuỗi phân rã <span class="font-mono text-purple-300">α</span> thúc đẩy công nghệ máy gia tốc và đo lường hạt nhân hiện đại.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. BÀI TRẮC NGHIỆM 3 CÂU HỎI TƯƠNG TÁC (#quiz) -->
+            <div id="quiz" class="rounded-3xl glass-card border border-slate-800 p-6 sm:p-8 scroll-mt-20">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-purple-400 uppercase tracking-wider">Đánh giá kiến thức vật lý hạt nhân siêu nặng &amp; cấu trúc Nhóm 18 Og - 118</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Bài Trắc Nghiệm 3 Câu Hỏi Về Oganesson (Og - 118)
+                        </h3>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-slate-950 border border-slate-800 font-mono text-sm">
+                            Điểm: <span id="og118QuizScore" class="text-purple-300 font-bold">0 / 3</span>
+                        </div>
+                        <button type="button" id="resetOg118QuizBtn"
+                            class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-mono text-slate-200 transition-colors cursor-pointer">
+                            Làm lại
+                        </button>
+                    </div>
+                </div>
+
+                <div id="og118QuizContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+                    <!-- Câu hỏi được render bởi JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 8. FOOTER VỚI NEO LÊN ĐẦU TRANG (#top) & LƯU Ý GIÁO DỤC TIẾNG VIỆT -->
+    <footer class="relative z-10 border-t border-slate-800/90 bg-slate-950 mt-16 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-mono">
+            <div class="flex items-center gap-3">
+                <span class="w-2.5 h-2.5 rounded-full og-badge-grad animate-pulse"></span>
+                <span>Og-118 · OGANESSON (²⁹⁴Og • t₁/₂ ≈ 0,7 ms)</span>
+                <a href="#top" class="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-300 transition-colors">
+                    ↑ Lên đầu trang (#top)
+                </a>
+            </div>
+            <div class="text-slate-500 text-center sm:text-right">
+                Lưu ý giáo dục: Trang web phục vụ học tập và mô phỏng trực quan vật lý hạt nhân siêu nặng, không thay thế dữ liệu chuẩn mực chính thức.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MÃ JAVASCRIPT TƯƠNG TÁC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // =========================================================================
+            // 1. Ô NGUYÊN TỐ TƯƠNG TÁC · Og - 118 (Đổi góc nhìn Khí hiếm 7p⁶ ↔ Tổng hợp ²⁴⁹Cf + ⁴⁸Ca)
+            // =========================================================================
+            const og118PeriodicTile = document.getElementById('og118PeriodicTile');
+            const toggleOg118TileBtn = document.getElementById('toggleOg118TileBtn');
+            const toggleOg118TileLabel = document.getElementById('toggleOg118TileLabel');
+            const tileZ118 = document.getElementById('tileZ118');
+            const tileBadge118 = document.getElementById('tileBadge118');
+            const tileSymbol118 = document.getElementById('tileSymbol118');
+            const tileSub118 = document.getElementById('tileSub118');
+            const tileKey1Label = document.getElementById('tileKey1Label');
+            const tileKey1Val = document.getElementById('tileKey1Val');
+            const tileKey2Label = document.getElementById('tileKey2Label');
+            const tileKey2Val = document.getElementById('tileKey2Val');
+            const tileSummary118 = document.getElementById('tileSummary118');
+            let isOgModeA = true;
+
+            function toggleOg118TileMode() {
+                isOgModeA = !isOgModeA;
+                if (isOgModeA) {
+                    og118PeriodicTile.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card-xl border-2 border-purple-400/65 shadow-og-violet transition-all duration-500 hover:scale-[1.02]';
+                    tileZ118.className = 'font-mono text-4xl font-extrabold text-purple-300 transition-colors';
+                    tileBadge118.className = 'inline-block px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-200 font-mono text-[10px] border border-purple-400/40 transition-all';
+                    tileBadge118.textContent = 'Siêu nặng 7p⁶ & Nhóm 18 · Tương đối tính mạnh';
+                    tileSymbol118.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-purple-200 to-cyan-300 drop-shadow-[0_0_20px_rgba(168,85,247,0.65)] transition-all duration-500';
+                    tileSub118.className = 'text-xs font-mono text-cyan-300 mt-1';
+                    tileSub118.textContent = '[294] u • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶ • 7 lớp (2,8,18,32,32,18,8)';
+                    tileKey1Label.textContent = 'Lớp hóa trị 7p⁶:';
+                    tileKey1Val.textContent = '(7p₁/₂)² (7p₃/₂)⁴';
+                    tileKey2Label.textContent = 'Bán rã & Pha dự đoán:';
+                    tileKey2Val.textContent = '²⁹⁴Og ≈ 0,7 ms • Rắn (~52 °C)';
+                    tileSummary118.textContent = 'Khí hiếm nặng nhất Chu kỳ 7 với tách spin–quỹ đạo lớn và mật độ electron làm mờ ranh giới lớp vỏ.';
+                } else {
+                    og118PeriodicTile.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card-xl border-2 border-cyan-400/65 shadow-og-cyan transition-all duration-500 hover:scale-[1.02]';
+                    tileZ118.className = 'font-mono text-4xl font-extrabold text-cyan-300 transition-colors';
+                    tileBadge118.className = 'inline-block px-2.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-200 font-mono text-[10px] border border-cyan-400/40 transition-all';
+                    tileBadge118.textContent = 'Tổng hợp ²⁴⁹Cf + ⁴⁸Ca · Chuỗi α → ²⁹⁰Lv';
+                    tileSymbol118.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-cyan-200 to-emerald-300 drop-shadow-[0_0_20px_rgba(6,182,212,0.65)] transition-all duration-500';
+                    tileSub118.className = 'text-xs font-mono text-emerald-300 mt-1';
+                    tileSub118.textContent = 'FLNR Dubna & LLNL (2002) • Tên gọi 28/11/2016';
+                    tileKey1Label.textContent = 'Phản ứng hợp hạch:';
+                    tileKey1Val.textContent = '²⁴⁹Cf + ⁴⁸Ca → ²⁹⁴Og + 3n';
+                    tileKey2Label.textContent = 'Chuỗi phân rã α:';
+                    tileKey2Val.textContent = '²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl';
+                    tileSummary118.textContent = 'Quan sát đầu năm 2002 tại FLNR Dubna & LLNL; tên oganesson phê chuẩn 28/11/2016 vinh danh Yuri Oganessian.';
+                }
+            }
+
+            toggleOg118TileBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggleOg118TileMode();
+            });
+            og118PeriodicTile.addEventListener('click', toggleOg118TileMode);
+            og118PeriodicTile.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleOg118TileMode();
+                }
+            });
+
+
+            // =========================================================================
+            // 2. MÔ HÌNH NGUYÊN TỬ & HẠT NHÂN ²⁹⁴Og TƯƠNG TÁC
+            // (118p + 176n, 7 lớp vỏ: K:2, L:8, M:18, N:32, O:32, P:18, Q:8)
+            // =========================================================================
+            const atomCanvas = document.getElementById('og118AtomCanvas');
+            const aCtx = atomCanvas.getContext('2d');
+            const atomWrapper = document.getElementById('og118-atom-wrapper');
+
+            const og118AlphaGammaBtn = document.getElementById('og118AlphaGammaBtn');
+            const og118PlayPauseBtn = document.getElementById('og118PlayPauseBtn');
+            const og118SpeedSlider = document.getElementById('og118SpeedSlider');
+            const og118SpeedValue = document.getElementById('og118SpeedValue');
+            const toggleOg118OrbitsBtn = document.getElementById('toggleOg118OrbitsBtn');
+            const toggleOg118OrbitsKnob = document.getElementById('toggleOg118OrbitsKnob');
+            const toggleOg1183DBtn = document.getElementById('toggleOg1183DBtn');
+            const toggleOg118RelEmphasisBtn = document.getElementById('toggleOg118RelEmphasisBtn');
+            const og118PulseHud = document.getElementById('og118PulseHud');
+            const og118ShellDetail = document.getElementById('og118ShellDetail');
+
+            let og118AtomPlaying = true;
+            let og118Speed = 1.0;
+            let showOg118Orbits = true;
+            let og118Is3D = true;
+            let ogRelEmphasis = true;
+            let lastOg118AtomTs = 0;
+            let og118SimTime = 0;
+            let activeOgShell = 'Q';
+            let gammaFlashTimer = 0;
+
+            // 7 lớp vỏ của Oganesson (Z = 118): K:2, L:8, M:18, N:32, O:32 (5f14), P:18 (6d10), Q:8 (7s2 7p6) => 118 electron
+            const og118Shells = [
+                { name: 'K', count: 2,  radiusRatio: 0.14, speed: 2.70, tiltY: 0.44, angle: 0.22 },
+                { name: 'L', count: 8,  radiusRatio: 0.26, speed: 2.25, tiltY: 0.44, angle: -0.26 },
+                { name: 'M', count: 18, radiusRatio: 0.38, speed: 1.85, tiltY: 0.44, angle: 0.34 },
+                { name: 'N', count: 32, radiusRatio: 0.51, speed: 1.50, tiltY: 0.44, angle: -0.18 },
+                { name: 'O', count: 32, radiusRatio: 0.65, speed: 1.20, tiltY: 0.44, angle: 0.28 },
+                { name: 'P', count: 18, radiusRatio: 0.79, speed: 0.96, tiltY: 0.44, angle: -0.22 },
+                { name: 'Q', count: 8,  radiusRatio: 0.92, speed: 0.78, tiltY: 0.44, angle: 0.14 }
+            ];
+
+            const ogShellDetailMap = {
+                K: '<strong class="text-purple-300 font-mono">Lớp K (n=1 • 2 e⁻ — 1s²):</strong> Lớp sát hạt nhân 118 proton nhất, chịu lực hút điện từ mạnh nhất của nguyên tử Og.',
+                L: '<strong class="text-purple-300 font-mono">Lớp L (n=2 • 8 e⁻ — 2s² 2p⁶):</strong> Lớp bão hòa 8 electron với độ tách spin–quỹ đạo tương đối tính rõ rệt.',
+                M: '<strong class="text-purple-300 font-mono">Lớp M (n=3 • 18 e⁻ — 3s² 3p⁶ 3d¹⁰):</strong> Lớp bão hòa 18 electron tham gia chắn điện tích hạt nhân.',
+                N: '<strong class="text-purple-300 font-mono">Lớp N (n=4 • 32 e⁻ — 4s² 4p⁶ 4d¹⁰ 4f¹⁴):</strong> Lớp vỏ 32 electron hoàn chỉnh của nguyên tử siêu nặng.',
+                O: '<strong class="text-cyan-300 font-mono">Lớp O (n=5 • 32 e⁻ — chứa 5f¹⁴):</strong> Phân lớp <span class="font-mono text-cyan-300">5f¹⁴</span> đầy đủ nhưng chắn kém, thúc đẩy hiệu ứng tương đối tính lên các lớp vỏ ngoài.',
+                P: '<strong class="text-emerald-300 font-mono">Lớp P (n=6 • 18 e⁻ — chứa 6d¹⁰):</strong> Phân lớp <span class="font-mono text-emerald-300">6d¹⁰</span> bão hòa nằm dưới lớp hóa trị cuối Chu kỳ 7.',
+                Q: '<strong class="text-purple-300 font-mono">Lớp Q (n=7 • 8 e⁻ — 7s² (7p₁/₂)² (7p₃/₂)⁴):</strong> Phân lớp hóa trị ngoài cùng của Og-118 chịu tách spin–quỹ đạo lớn giữa <span class="font-mono text-purple-300">7p₁/₂</span> và <span class="font-mono text-cyan-300">7p₃/₂</span>, làm tăng độ phân cực và làm mờ ranh giới lớp vỏ.'
+            };
+
+            function syncOgShellSelection() {
+                document.querySelectorAll('.og-shell-item').forEach(btn => {
+                    const k = btn.getAttribute('data-og-shell');
+                    const sel = k === activeOgShell;
+                    if (k === 'Q') {
+                        btn.className = sel
+                            ? 'og-shell-item p-1.5 rounded-lg bg-purple-950/90 border-2 border-purple-300 transition-all cursor-pointer'
+                            : 'og-shell-item p-1.5 rounded-lg bg-purple-950/85 border border-purple-400/60 hover:border-purple-300 transition-all cursor-pointer';
+                    } else if (k === 'P') {
+                        btn.className = sel
+                            ? 'og-shell-item p-1.5 rounded-lg bg-emerald-950/90 border-2 border-emerald-300 transition-all cursor-pointer'
+                            : 'og-shell-item p-1.5 rounded-lg bg-emerald-950/65 border border-emerald-400/50 hover:border-emerald-300 transition-all cursor-pointer';
+                    } else if (k === 'O') {
+                        btn.className = sel
+                            ? 'og-shell-item p-1.5 rounded-lg bg-cyan-950/90 border-2 border-cyan-300 transition-all cursor-pointer'
+                            : 'og-shell-item p-1.5 rounded-lg bg-cyan-950/65 border border-cyan-400/50 hover:border-cyan-300 transition-all cursor-pointer';
+                    } else {
+                        btn.className = sel
+                            ? 'og-shell-item p-1.5 rounded-lg bg-slate-800 border-2 border-purple-400 transition-all cursor-pointer'
+                            : 'og-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-purple-400/60 transition-all cursor-pointer';
+                    }
+                });
+            }
+
+            document.querySelectorAll('.og-shell-item').forEach(btn => {
+                const k = btn.getAttribute('data-og-shell');
+                btn.addEventListener('click', () => {
+                    activeOgShell = k;
+                    syncOgShellSelection();
+                    if (ogShellDetailMap[k]) {
+                        og118ShellDetail.innerHTML = ogShellDetailMap[k];
+                    }
+                });
+            });
+
+            // Hạt nhân Og-294: 118 proton + 176 neutron = 294 nucleon
+            const og118Nucleons = [];
+            const totalOg118Nucleons = 294;
+            for (let i = 0; i < totalOg118Nucleons; i++) {
+                const phi = Math.acos(1 - 2 * (i + 0.5) / totalOg118Nucleons);
+                const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+                const rLayer = Math.cbrt((i + 1) / totalOg118Nucleons);
+                og118Nucleons.push({
+                    x: Math.sin(phi) * Math.cos(theta) * rLayer,
+                    y: Math.sin(phi) * Math.sin(theta) * rLayer,
+                    z: Math.cos(phi) * rLayer,
+                    isProton: i < 118,
+                    phase: i * 0.61
+                });
+            }
+            for (let i = og118Nucleons.length - 1; i > 0; i--) {
+                const j = (i * 118 + 47) % (i + 1);
+                const tmp = og118Nucleons[i].isProton;
+                og118Nucleons[i].isProton = og118Nucleons[j].isProton;
+                og118Nucleons[j].isProton = tmp;
+            }
+
+            const alphaClusters = [];
+            const gammaPhotons = [];
+
+            function triggerOgAlphaGammaPulse() {
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+
+                gammaFlashTimer = 1.0;
+
+                const alphaAngle = -Math.PI / 5 + (Math.random() - 0.5) * 0.5;
+                alphaClusters.push({
+                    x: cx,
+                    y: cy,
+                    vx: Math.cos(alphaAngle) * 185,
+                    vy: Math.sin(alphaAngle) * 185,
+                    spin: 0,
+                    life: 1.0
+                });
+
+                for (let g = 0; g < 14; g++) {
+                    const ang = (g / 14) * Math.PI * 2 + Math.random() * 0.18;
+                    gammaPhotons.push({
+                        x: cx + Math.cos(ang) * 24,
+                        y: cy + Math.sin(ang) * 24,
+                        vx: Math.cos(ang) * 235,
+                        vy: Math.sin(ang) * 235,
+                        angle: ang,
+                        phase: g * 0.5,
+                        life: 1.0
+                    });
+                }
+
+                og118PulseHud.textContent = 'PHÁT XUNG ALPHA ⁴He²⁺ (2p + 2n) & PHOTON γ • PHÂN RÃ ²⁹⁴Og → ²⁹⁰Lv';
+            }
+
+            og118AlphaGammaBtn.addEventListener('click', triggerOgAlphaGammaPulse);
+
+            function resizeOg118AtomCanvas() {
+                const rect = atomWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                atomCanvas.width = rect.width * dpr;
+                atomCanvas.height = rect.height * dpr;
+                aCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeOg118AtomCanvas);
+            resizeOg118AtomCanvas();
+
+            og118PlayPauseBtn.addEventListener('click', () => {
+                og118AtomPlaying = !og118AtomPlaying;
+                og118PlayPauseBtn.textContent = og118AtomPlaying ? 'Tạm dừng' : 'Tiếp tục';
+            });
+
+            og118SpeedSlider.addEventListener('input', (e) => {
+                og118Speed = parseFloat(e.target.value);
+                og118SpeedValue.textContent = og118Speed.toFixed(1) + 'x';
+            });
+
+            toggleOg118OrbitsBtn.addEventListener('click', () => {
+                showOg118Orbits = !showOg118Orbits;
+                toggleOg118OrbitsBtn.setAttribute('aria-pressed', showOg118Orbits);
+                toggleOg118OrbitsBtn.classList.toggle('bg-purple-500', showOg118Orbits);
+                toggleOg118OrbitsBtn.classList.toggle('bg-slate-700', !showOg118Orbits);
+                toggleOg118OrbitsKnob.classList.toggle('translate-x-5', showOg118Orbits);
+                toggleOg118OrbitsKnob.classList.toggle('translate-x-0', !showOg118Orbits);
+            });
+
+            toggleOg1183DBtn.addEventListener('click', () => {
+                og118Is3D = !og118Is3D;
+                toggleOg1183DBtn.textContent = og118Is3D ? 'Chế độ: 3D Không gian' : 'Chế độ: 2D Phẳng';
+            });
+
+            toggleOg118RelEmphasisBtn.addEventListener('click', () => {
+                ogRelEmphasis = !ogRelEmphasis;
+                toggleOg118RelEmphasisBtn.textContent = ogRelEmphasis ? '7p⁶: Bật' : '7p⁶: Tắt';
+            });
+
+            function renderOg118Atom(timestamp) {
+                if (!lastOg118AtomTs) lastOg118AtomTs = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastOg118AtomTs) / 1000);
+                lastOg118AtomTs = timestamp;
+                if (og118AtomPlaying) {
+                    og118SimTime += dt * og118Speed;
+                }
+                if (gammaFlashTimer > 0) {
+                    gammaFlashTimer = Math.max(0, gammaFlashTimer - dt * 1.4);
+                }
+
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.46;
+
+                aCtx.clearRect(0, 0, width, height);
+
+                const aura = aCtx.createRadialGradient(cx, cy, 8, cx, cy, maxR * 0.96);
+                aura.addColorStop(0, `rgba(168, 85, 247, ${0.18 + gammaFlashTimer * 0.28})`);
+                aura.addColorStop(0.55, `rgba(6, 182, 212, ${0.11 + gammaFlashTimer * 0.18})`);
+                aura.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                aCtx.fillStyle = aura;
+                aCtx.fillRect(0, 0, width, height);
+
+                if (gammaFlashTimer > 0) {
+                    const shockR = (1 - gammaFlashTimer) * maxR * 0.95;
+                    aCtx.beginPath();
+                    aCtx.arc(cx, cy, shockR, 0, Math.PI * 2);
+                    aCtx.strokeStyle = `rgba(16, 185, 129, ${gammaFlashTimer * 0.78})`;
+                    aCtx.lineWidth = 2.5;
+                    aCtx.stroke();
+                }
+
+                for (let i = gammaPhotons.length - 1; i >= 0; i--) {
+                    const w = gammaPhotons[i];
+                    if (og118AtomPlaying) {
+                        w.x += w.vx * dt;
+                        w.y += w.vy * dt;
+                        w.life -= dt * 0.85;
+                        w.phase += dt * 30;
+                    }
+                    if (w.life <= 0) {
+                        gammaPhotons.splice(i, 1);
+                        continue;
+                    }
+
+                    aCtx.save();
+                    aCtx.translate(w.x, w.y);
+                    aCtx.rotate(w.angle);
+                    aCtx.beginPath();
+                    for (let wx = -14; wx <= 14; wx += 2) {
+                        const wy = Math.sin(wx * 0.58 - w.phase) * 3.8;
+                        if (wx === -14) aCtx.moveTo(wx, wy);
+                        else aCtx.lineTo(wx, wy);
+                    }
+                    aCtx.strokeStyle = `rgba(16, 185, 129, ${w.life})`;
+                    aCtx.lineWidth = 2;
+                    aCtx.shadowBlur = 10;
+                    aCtx.shadowColor = '#10b981';
+                    aCtx.stroke();
+                    aCtx.restore();
+                }
+
+                const drawList = [];
+
+                og118Shells.forEach((shell, sIdx) => {
+                    const r = maxR * shell.radiusRatio;
+                    const tiltY = og118Is3D ? shell.tiltY : 1.0;
+                    const rot = og118Is3D ? shell.angle : 0;
+                    const isSelectedShell = shell.name === activeOgShell;
+
+                    if (showOg118Orbits) {
+                        aCtx.save();
+                        aCtx.translate(cx, cy);
+                        aCtx.rotate(rot);
+                        aCtx.scale(1, tiltY);
+                        aCtx.beginPath();
+                        aCtx.arc(0, 0, r, 0, Math.PI * 2);
+                        if (isSelectedShell) {
+                            aCtx.strokeStyle = 'rgba(168, 85, 247, 0.88)';
+                            aCtx.lineWidth = 2.4;
+                        } else if (sIdx === 6) {
+                            aCtx.strokeStyle = ogRelEmphasis ? 'rgba(6, 182, 212, 0.55)' : 'rgba(148, 163, 184, 0.25)';
+                            aCtx.lineWidth = ogRelEmphasis ? 1.6 : 1.1;
+                        } else if (sIdx === 5) {
+                            aCtx.strokeStyle = 'rgba(16, 185, 129, 0.42)';
+                            aCtx.lineWidth = 1.4;
+                        } else if (sIdx === 4) {
+                            aCtx.strokeStyle = 'rgba(6, 182, 212, 0.34)';
+                            aCtx.lineWidth = 1.3;
+                        } else {
+                            aCtx.strokeStyle = 'rgba(148, 163, 184, 0.16)';
+                            aCtx.lineWidth = 1;
+                        }
+                        aCtx.stroke();
+                        aCtx.restore();
+                    }
+
+                    const dir = sIdx % 2 === 0 ? 1 : -1;
+                    for (let e = 0; e < shell.count; e++) {
+                        const baseAngle = (e / shell.count) * Math.PI * 2;
+                        const theta = baseAngle + og118SimTime * shell.speed * dir;
+
+                        const lx = Math.cos(theta) * r;
+                        const ly = Math.sin(theta) * r * tiltY;
+                        const rx = lx * Math.cos(rot) - ly * Math.sin(rot);
+                        const ry = lx * Math.sin(rot) + ly * Math.cos(rot);
+                        const zDepth = og118Is3D ? Math.sin(theta) * r : 4;
+
+                        // Trên lớp Q (8 electron): 7p3/2 (4 e⁻ lục lam), 7p1/2 (2 e⁻ tím), 7s2 (2 e⁻ hổ phách)
+                        const isQ7pThreeHalf = sIdx === 6 && e < 4;
+                        const isQ7pOneHalf = sIdx === 6 && (e === 4 || e === 5);
+                        const isQ7sTwo = sIdx === 6 && e >= 6;
+                        const isP6d = sIdx === 5 && e < 10;
+                        const isO5f = sIdx === 4 && e < 14;
+
+                        drawList.push({
+                            type: 'electron',
+                            x: cx + rx,
+                            y: cy + ry,
+                            z: zDepth,
+                            isQ7pThreeHalf,
+                            isQ7pOneHalf,
+                            isQ7sTwo,
+                            isP6d,
+                            isO5f,
+                            isSelectedShell
+                        });
+                    }
+                });
+
+                const vibAmp = og118AtomPlaying ? 1.2 : 0;
+                const nVibX = Math.sin(timestamp * 0.026) * vibAmp;
+                const nVibY = Math.cos(timestamp * 0.031) * vibAmp;
+                drawList.push({
+                    type: 'nucleus',
+                    x: cx + nVibX,
+                    y: cy + nVibY,
+                    z: 0,
+                    radius: Math.max(16, maxR * 0.098)
+                });
+
+                drawList.sort((a, b) => a.z - b.z);
+
+                drawList.forEach(item => {
+                    if (item.type === 'nucleus') {
+                        const nGlow = aCtx.createRadialGradient(item.x, item.y, 2, item.x, item.y, item.radius * 2.2);
+                        nGlow.addColorStop(0, 'rgba(168, 85, 247, 0.55)');
+                        nGlow.addColorStop(0.55, 'rgba(6, 182, 212, 0.24)');
+                        nGlow.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                        aCtx.fillStyle = nGlow;
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, item.radius * 2.2, 0, Math.PI * 2);
+                        aCtx.fill();
+
+                        const rotNuc = og118SimTime * 0.55;
+                        const sortedNuc = og118Nucleons.map(n => {
+                            const nx = n.x * Math.cos(rotNuc) - n.z * Math.sin(rotNuc);
+                            const nz = n.x * Math.sin(rotNuc) + n.z * Math.cos(rotNuc);
+                            return { ...n, rx: nx, rz: nz };
+                        }).sort((a, b) => a.rz - b.rz);
+
+                        sortedNuc.forEach(n => {
+                            const jx = Math.sin(timestamp * 0.021 + n.phase) * (vibAmp * 0.45);
+                            const jy = Math.cos(timestamp * 0.024 + n.phase) * (vibAmp * 0.45);
+                            const px = item.x + n.rx * item.radius + jx;
+                            const py = item.y + n.y * item.radius + jy;
+                            const pSize = Math.max(1.9, item.radius * 0.18);
+
+                            aCtx.beginPath();
+                            aCtx.arc(px, py, pSize, 0, Math.PI * 2);
+                            if (n.isProton) {
+                                aCtx.fillStyle = n.rz > 0 ? '#c084fc' : '#7e22ce';
+                            } else {
+                                aCtx.fillStyle = n.rz > 0 ? '#e2e8f0' : '#64748b';
+                            }
+                            aCtx.fill();
+                        });
+                    } else {
+                        const scale = og118Is3D ? (1 + (item.z / maxR) * 0.20) : 1;
+                        const valActive = ogRelEmphasis && (item.isQ7pThreeHalf || item.isQ7pOneHalf || item.isQ7sTwo);
+                        const highlight = valActive || item.isP6d || item.isO5f || item.isSelectedShell;
+                        const eRad = Math.max(2.1, (valActive ? 5.0 : (highlight ? 3.5 : 2.6)) * scale);
+
+                        if (item.isQ7pThreeHalf && ogRelEmphasis) {
+                            aCtx.shadowBlur = 18;
+                            aCtx.shadowColor = '#06b6d4';
+                            aCtx.fillStyle = '#a5f3fc';
+                        } else if (item.isQ7pOneHalf && ogRelEmphasis) {
+                            aCtx.shadowBlur = 18;
+                            aCtx.shadowColor = '#a855f7';
+                            aCtx.fillStyle = '#e9d5ff';
+                        } else if (item.isQ7sTwo && ogRelEmphasis) {
+                            aCtx.shadowBlur = 15;
+                            aCtx.shadowColor = '#f59e0b';
+                            aCtx.fillStyle = '#fde68a';
+                        } else if (item.isP6d) {
+                            aCtx.shadowBlur = 11;
+                            aCtx.shadowColor = '#10b981';
+                            aCtx.fillStyle = '#a7f3d0';
+                        } else if (item.isO5f) {
+                            aCtx.shadowBlur = 10;
+                            aCtx.shadowColor = '#06b6d4';
+                            aCtx.fillStyle = '#bae6fd';
+                        } else if (item.isSelectedShell) {
+                            aCtx.shadowBlur = 8;
+                            aCtx.shadowColor = '#a855f7';
+                            aCtx.fillStyle = '#e9d5ff';
+                        } else {
+                            aCtx.shadowBlur = 4;
+                            aCtx.shadowColor = '#cbd5e1';
+                            aCtx.fillStyle = '#e2e8f0';
+                        }
+
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, eRad, 0, Math.PI * 2);
+                        aCtx.fill();
+                        aCtx.shadowBlur = 0;
+                    }
+                });
+
+                for (let i = alphaClusters.length - 1; i >= 0; i--) {
+                    const al = alphaClusters[i];
+                    if (og118AtomPlaying) {
+                        al.x += al.vx * dt;
+                        al.y += al.vy * dt;
+                        al.spin += dt * 7.5;
+                        al.life -= dt * 0.55;
+                    }
+                    if (al.life <= 0) {
+                        alphaClusters.splice(i, 1);
+                        continue;
+                    }
+
+                    aCtx.save();
+                    aCtx.globalAlpha = Math.min(1, al.life * 1.3);
+                    const offsets = [
+                        { dx: -4.5, dy: -4.5, p: true },
+                        { dx: 4.5, dy: 4.5, p: true },
+                        { dx: 4.5, dy: -4.5, p: false },
+                        { dx: -4.5, dy: 4.5, p: false }
+                    ];
+                    offsets.forEach(o => {
+                        const rx = o.dx * Math.cos(al.spin) - o.dy * Math.sin(al.spin);
+                        const ry = o.dx * Math.sin(al.spin) + o.dy * Math.cos(al.spin);
+                        aCtx.beginPath();
+                        aCtx.arc(al.x + rx, al.y + ry, 4.2, 0, Math.PI * 2);
+                        aCtx.fillStyle = o.p ? '#c084fc' : '#f8fafc';
+                        aCtx.fill();
+                    });
+
+                    aCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    aCtx.fillStyle = '#a7f3d0';
+                    aCtx.fillText('α (⁴He²⁺)', al.x + 12, al.y - 6);
+                    aCtx.restore();
+                }
+
+                requestAnimationFrame(renderOg118Atom);
+            }
+            requestAnimationFrame(renderOg118Atom);
+
+
+            // =========================================================================
+            // 3. 4 TAB ('Og⁰ (7p⁶ dự đoán)', 'Og²⁺ / Og⁴⁺ (Lý thuyết)', '²⁹⁴Og (t₁/₂ ≈ 0,7 ms)', 'Tương tác spin–quỹ đạo')
+            // & BIỂU ĐỒ PHÂN BỐ NĂNG LƯỢNG PHÂN RÃ & TIẾT DIỆN PHẢN ỨNG ²⁴⁹Cf + ⁴⁸Ca
+            // =========================================================================
+            const btnOgTab0 = document.getElementById('btnOgTab0');
+            const btnOgTabIon = document.getElementById('btnOgTabIon');
+            const btnOgTab294 = document.getElementById('btnOgTab294');
+            const btnOgTabSpinOrbit = document.getElementById('btnOgTabSpinOrbit');
+
+            const ogStateSwatch = document.getElementById('ogStateSwatch');
+            const ogStateBadge = document.getElementById('ogStateBadge');
+            const ogStateTitle = document.getElementById('ogStateTitle');
+            const ogStateDesc = document.getElementById('ogStateDesc');
+            const ogStateHighlight = document.getElementById('ogStateHighlight');
+            const ogStateNote = document.getElementById('ogStateNote');
+            const ogChartHeaderTitle = document.getElementById('ogChartHeaderTitle');
+            const ogSpecHoverReadout = document.getElementById('ogSpecHoverReadout');
+            const ogSpecModeTag = document.getElementById('ogSpecModeTag');
+            const ogCurveLegend = document.getElementById('ogCurveLegend');
+            const ogSpecCanvas = document.getElementById('ogSpectrumCanvas');
+            const sCtx = ogSpecCanvas.getContext('2d');
+
+            let activeOgTab = 'og0'; // 'og0' | 'ion' | 'og294' | 'spinorbit'
+            let ogHoverRatio = 0.72;
+
+            function selectOgTab(mode) {
+                activeOgTab = mode;
+
+                btnOgTab0.className = mode === 'og0'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-purple-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-purple-300 hover:text-white transition-all cursor-pointer';
+
+                btnOgTabIon.className = mode === 'ion'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-cyan-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer';
+
+                btnOgTab294.className = mode === 'og294'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-emerald-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-emerald-300 hover:text-white transition-all cursor-pointer';
+
+                btnOgTabSpinOrbit.className = mode === 'spinorbit'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+
+                if (mode === 'og0') {
+                    ogStateSwatch.className = 'w-6 h-6 rounded-full bg-purple-400 shadow-[0_0_16px_rgba(168,85,247,0.85)] flex-shrink-0 transition-all';
+                    ogStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/40 text-purple-200 font-mono text-xs font-bold';
+                    ogStateBadge.textContent = 'Og⁰ (7p⁶ dự đoán) • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶';
+                    ogStateTitle.textContent = 'Nguyên Tử Trung Hòa Og⁰ — Độ Phân Cực Cao & Xu Hướng Rắn';
+                    ogStateDesc.innerHTML = 'Trong nguyên tử <strong class="text-purple-300">Og⁰</strong>, độ phân cực lưỡng cực lớn và tương tác van der Waals mạnh khiến các mô hình dự đoán nhiệt độ nóng chảy khoảng <strong class="font-mono text-emerald-300">~325 K (~52 °C)</strong> và khối lượng riêng pha rắn khoảng <strong class="font-mono text-cyan-300">~7,2 g/cm³</strong>, khác biệt rõ rệt so với khí hiếm nhẹ hơn.';
+                    ogStateHighlight.textContent = 'T_nc dự đoán ~325 K (~52 °C) • ρ ~7,2 g/cm³';
+                    ogStateNote.textContent = 'Mật độ electron lan tỏa quanh vỏ ngoài làm giảm tính khu trú vỏ đặc trưng của khí hiếm nhẹ.';
+                    ogChartHeaderTitle.textContent = 'BIỂU ĐỒ PHÂN BỐ NĂNG LƯỢNG PHÂN RÃ & TIẾT DIỆN PHẢN ỨNG ²⁴⁹Cf + ⁴⁸Ca — Og⁰';
+                    ogSpecModeTag.textContent = '9,5–12,5 MeV • Og⁰';
+                    ogCurveLegend.textContent = '● Đường liền: Hồ sơ phân bố năng lượng (%) • Đường đứt: Tiết diện ²⁴⁹Cf + ⁴⁸Ca tương đối (%)';
+                    ogCurveLegend.className = 'text-purple-300 font-bold';
+                    ogHoverRatio = 0.72;
+                } else if (mode === 'ion') {
+                    ogStateSwatch.className = 'w-6 h-6 rounded-full bg-cyan-400 shadow-[0_0_16px_rgba(6,182,212,0.85)] flex-shrink-0 transition-all';
+                    ogStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-200 font-mono text-xs font-bold';
+                    ogStateBadge.textContent = 'Og²⁺ / Og⁴⁺ (Lý thuyết) • Hóa học lượng tử Nhóm 18';
+                    ogStateTitle.textContent = 'Trạng Thái Lý Thuyết Og²⁺ / Og⁴⁺ & Liên Kết Hóa Học';
+                    ogStateDesc.innerHTML = 'Các nghiên cứu hóa học lượng tử dự đoán <strong class="font-mono text-cyan-300">Og</strong> có năng lượng ion hóa thấp hơn nhiều so với <span class="font-mono text-white">Rn</span> và ái lực electron dương, mở ra khả năng hình thành liên kết với nguyên tử có độ âm điện cao như flo (<span class="font-mono text-emerald-300">Og–F</span>) và các trạng thái <strong class="font-mono text-purple-300">Og²⁺ / Og⁴⁺</strong> trong mô hình lý thuyết.';
+                    ogStateHighlight.textContent = 'Ái lực electron dương • Dự đoán liên kết Og–F & trạng thái +2/+4';
+                    ogStateNote.textContent = 'Hiệu ứng tương đối tính làm suy yếu tính trơ tuyệt đối của lớp vỏ hóa trị Nhóm 18.';
+                    ogChartHeaderTitle.textContent = 'BIỂU ĐỒ PHÂN BỐ NĂNG LƯỢNG PHÂN RÃ & TIẾT DIỆN PHẢN ỨNG ²⁴⁹Cf + ⁴⁸Ca — Og²⁺ / Og⁴⁺';
+                    ogSpecModeTag.textContent = '9,5–12,5 MeV • Og²⁺ / Og⁴⁺';
+                    ogCurveLegend.textContent = '● Đường liền: Hồ sơ trạng thái Og²⁺ (%) • Đường đứt: Hồ sơ Og⁴⁺ / Tiết diện (%)';
+                    ogCurveLegend.className = 'text-cyan-300 font-bold';
+                    ogHoverRatio = 0.58;
+                } else if (mode === 'og294') {
+                    ogStateSwatch.className = 'w-6 h-6 rounded-full bg-emerald-400 shadow-[0_0_16px_rgba(16,185,129,0.85)] flex-shrink-0 transition-all';
+                    ogStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-200 font-mono text-xs font-bold';
+                    ogStateBadge.textContent = '²⁹⁴Og (t₁/₂ ≈ 0,7 ms) • 118p + 176n • α & SF';
+                    ogStateTitle.textContent = 'Đồng Vị Chính ²⁹⁴Og — Chu Kỳ Bán Rã ~0,7 ms';
+                    ogStateDesc.innerHTML = '<strong class="text-emerald-300">²⁹⁴Og</strong> (118 proton, 176 neutron, khối lượng chuẩn <span class="font-mono text-cyan-300">[294] u</span>) có chu kỳ bán rã khoảng <strong class="font-mono text-amber-300">t₁/₂ ≈ 0,7 ms</strong>, phân rã alpha thành <strong class="text-purple-300">²⁹⁰Lv</strong> (kèm nhánh phân hạch tự phát <span class="font-mono text-cyan-300">SF</span>) và được tạo ra qua phản ứng <span class="font-mono text-white">²⁴⁹Cf + ⁴⁸Ca</span>.';
+                    ogStateHighlight.textContent = 't₁/₂ ≈ 0,7 ms • ²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl';
+                    ogStateNote.textContent = 'Đỉnh năng lượng phân rã alpha đặc trưng của ²⁹⁴Og nằm quanh vùng ~11,65 MeV trong dải 9,5–12,5 MeV.';
+                    ogChartHeaderTitle.textContent = 'BIỂU ĐỒ PHÂN BỐ NĂNG LƯỢNG PHÂN RÃ & TIẾT DIỆN PHẢN ỨNG ²⁴⁹Cf + ⁴⁸Ca — ²⁹⁴Og';
+                    ogSpecModeTag.textContent = '9,5–12,5 MeV • ²⁹⁴Og (~0,7 ms)';
+                    ogCurveLegend.textContent = '● Đường liền: Đỉnh phân rã α của ²⁹⁴Og (%) • Đường đứt: Tiết diện ²⁴⁹Cf + ⁴⁸Ca (%)';
+                    ogCurveLegend.className = 'text-emerald-300 font-bold';
+                    ogHoverRatio = 0.72;
+                } else {
+                    ogStateSwatch.className = 'w-6 h-6 rounded-full bg-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.85)] flex-shrink-0 transition-all';
+                    ogStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold';
+                    ogStateBadge.textContent = 'Tương tác spin–quỹ đạo • Tách 7p₁/₂ – 7p₃/₂';
+                    ogStateTitle.textContent = 'Tương Tác Spin–Quỹ Đạo & Mờ Hóa Ranh Giới Lớp Vỏ';
+                    ogStateDesc.innerHTML = 'Do điện tích hạt nhân lớn <span class="font-mono text-purple-300">Z = 118</span>, tương tác <strong class="text-amber-300">spin–quỹ đạo</strong> tách mạnh mức <span class="font-mono text-purple-300">7p₁/₂</span> và <span class="font-mono text-cyan-300">7p₃/₂</span>, làm suy yếu khoảng cách năng lượng truyền thống giữa các lớp vỏ và tạo phân bố mật độ electron gần như đồng đều hơn quanh nguyên tử.';
+                    ogStateHighlight.textContent = 'Tách spin–quỹ đạo lớn ở 7p • Mật độ electron lan tỏa';
+                    ogStateNote.textContent = 'Một trong những biểu hiện tương đối tính rõ rệt nhất ở cuối Chu kỳ 7.';
+                    ogChartHeaderTitle.textContent = 'BIỂU ĐỒ PHÂN BỐ NĂNG LƯỢNG PHÂN RÃ & TIẾT DIỆN PHẢN ỨNG ²⁴⁹Cf + ⁴⁸Ca — SPIN–QUỸ ĐẠO';
+                    ogSpecModeTag.textContent = '9,5–12,5 MeV • Spin–quỹ đạo';
+                    ogCurveLegend.textContent = '● Đường liền: Phân bố spin–quỹ đạo (%) • Đường đứt: Tiết diện ²⁴⁹Cf + ⁴⁸Ca (%)';
+                    ogCurveLegend.className = 'text-amber-300 font-bold';
+                    ogHoverRatio = 0.52;
+                }
+                drawOgSpectrumChart();
+            }
+
+            btnOgTab0.addEventListener('click', () => selectOgTab('og0'));
+            btnOgTabIon.addEventListener('click', () => selectOgTab('ion'));
+            btnOgTab294.addEventListener('click', () => selectOgTab('og294'));
+            btnOgTabSpinOrbit.addEventListener('click', () => selectOgTab('spinorbit'));
+
+            // Trục hoành X: 9,5 MeV (r=0) đến 12,5 MeV (r=1)
+            // Đường liền: Cường độ / Xác suất phân bố (%) | Đường đứt: Hồ sơ tiết diện phản ứng 249Cf + 48Ca tương đối (%)
+            function getOgChartValueAtRatio(r) {
+                const energyMeV = 9.5 + r * 3.0;
+                let primaryPct = 5;
+                const crossSectionPct = Math.min(100, 12 + 78 * Math.exp(-Math.pow((energyMeV - 11.25) / 0.55, 2)));
+
+                if (activeOgTab === 'og0') {
+                    primaryPct = Math.min(100, 6 + 86 * Math.exp(-Math.pow((energyMeV - 11.65) / 0.24, 2)));
+                } else if (activeOgTab === 'ion') {
+                    primaryPct = Math.min(100, 7 + 76 * Math.exp(-Math.pow((energyMeV - 11.20) / 0.42, 2)));
+                } else if (activeOgTab === 'og294') {
+                    primaryPct = Math.min(100, 6 + 94 * Math.exp(-Math.pow((energyMeV - 11.65) / 0.19, 2)));
+                } else {
+                    primaryPct = Math.min(100, 10 + 72 * Math.exp(-Math.pow((energyMeV - 11.05) / 0.32, 2)) + 48 * Math.exp(-Math.pow((energyMeV - 11.85) / 0.28, 2)));
+                }
+
+                return {
+                    energyMeV,
+                    primaryPct,
+                    crossSectionPct
+                };
+            }
+
+            function drawOgSpectrumChart() {
+                const dpr = window.devicePixelRatio || 1;
+                const rect = ogSpecCanvas.getBoundingClientRect();
+                const width = rect.width || ogSpecCanvas.parentElement.clientWidth - 32;
+                const height = rect.height || 240;
+                ogSpecCanvas.width = width * dpr;
+                ogSpecCanvas.height = height * dpr;
+                sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                sCtx.clearRect(0, 0, width, height);
+
+                const padL = 46;
+                const padR = 16;
+                const padT = 18;
+                const padB = 34;
+                const plotW = Math.max(40, width - padL - padR);
+                const plotH = Math.max(40, height - padT - padB);
+
+                // Trục tung Y (%)
+                sCtx.font = '9px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'right';
+                [100, 75, 50, 25, 0].forEach(pct => {
+                    const y = padT + (1 - pct / 100) * plotH;
+                    sCtx.fillStyle = '#94a3b8';
+                    sCtx.fillText(`${pct}%`, padL - 6, y + 3);
+                    sCtx.beginPath();
+                    sCtx.moveTo(padL, y);
+                    sCtx.lineTo(padL + plotW, y);
+                    sCtx.strokeStyle = 'rgba(71, 85, 105, 0.22)';
+                    sCtx.stroke();
+                });
+
+                // Thanh gradient trục hoành X (9,5 -> 12,5 MeV)
+                const barGrad = sCtx.createLinearGradient(padL, 0, padL + plotW, 0);
+                barGrad.addColorStop(0.0, '#06b6d4');
+                barGrad.addColorStop(0.5, '#a855f7');
+                barGrad.addColorStop(0.72, '#10b981');
+                barGrad.addColorStop(1.0, '#f59e0b');
+                sCtx.fillStyle = barGrad;
+                sCtx.globalAlpha = 0.65;
+                sCtx.fillRect(padL, padT + plotH + 4, plotW, 6);
+                sCtx.globalAlpha = 1;
+
+                // Nhãn trục hoành X (9,5–12,5 MeV)
+                sCtx.font = '10px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'center';
+                [9.5, 10.1, 10.7, 11.3, 11.9, 12.5].forEach(val => {
+                    const r = (val - 9.5) / 3.0;
+                    const x = padL + r * plotW;
+                    const isPeak = val === 11.3 || val === 11.9;
+                    sCtx.fillStyle = isPeak ? '#a7f3d0' : '#94a3b8';
+                    sCtx.fillText(`${val.toFixed(1).replace('.', ',')} MeV`, x, padT + plotH + 23);
+                    sCtx.beginPath();
+                    sCtx.moveTo(x, padT);
+                    sCtx.lineTo(x, padT + plotH);
+                    sCtx.strokeStyle = isPeak ? 'rgba(16, 185, 129, 0.35)' : 'rgba(71, 85, 105, 0.18)';
+                    sCtx.stroke();
+                });
+
+                // Đường đứt: Hồ sơ tiết diện phản ứng 249Cf + 48Ca tương đối (%)
+                sCtx.save();
+                sCtx.setLineDash([5, 4]);
+                sCtx.beginPath();
+                for (let px = 0; px <= plotW; px++) {
+                    const r = px / plotW;
+                    const { crossSectionPct } = getOgChartValueAtRatio(r);
+                    const y = padT + plotH * (1 - crossSectionPct / 100);
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.strokeStyle = 'rgba(6, 182, 212, 0.72)';
+                sCtx.lineWidth = 1.8;
+                sCtx.stroke();
+                sCtx.restore();
+
+                let strokeCol = '#a855f7';
+                let fillCol = 'rgba(168, 85, 247, 0.22)';
+                if (activeOgTab === 'ion') {
+                    strokeCol = '#06b6d4';
+                    fillCol = 'rgba(6, 182, 212, 0.20)';
+                } else if (activeOgTab === 'og294') {
+                    strokeCol = '#10b981';
+                    fillCol = 'rgba(16, 185, 129, 0.22)';
+                } else if (activeOgTab === 'spinorbit') {
+                    strokeCol = '#f59e0b';
+                    fillCol = 'rgba(245, 158, 11, 0.22)';
+                }
+
+                // Vùng & đường liền nét
+                sCtx.beginPath();
+                sCtx.moveTo(padL, padT + plotH);
+                for (let px = 0; px <= plotW; px++) {
+                    const r = px / plotW;
+                    const { primaryPct } = getOgChartValueAtRatio(r);
+                    const y = padT + plotH * (1 - primaryPct / 100);
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.lineTo(padL + plotW, padT + plotH);
+                sCtx.closePath();
+                sCtx.fillStyle = fillCol;
+                sCtx.fill();
+
+                sCtx.beginPath();
+                for (let px = 0; px <= plotW; px++) {
+                    const r = px / plotW;
+                    const { primaryPct } = getOgChartValueAtRatio(r);
+                    const y = padT + plotH * (1 - primaryPct / 100);
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.strokeStyle = strokeCol;
+                sCtx.lineWidth = 2.5;
+                sCtx.stroke();
+
+                // Đường gióng chữ thập & tooltip nổi
+                const hx = padL + ogHoverRatio * plotW;
+                const info = getOgChartValueAtRatio(ogHoverRatio);
+                const hy = padT + plotH * (1 - info.primaryPct / 100);
+
+                sCtx.strokeStyle = 'rgba(248, 250, 252, 0.45)';
+                sCtx.setLineDash([3, 3]);
+                sCtx.beginPath();
+                sCtx.moveTo(hx, padT);
+                sCtx.lineTo(hx, padT + plotH);
+                sCtx.moveTo(padL, hy);
+                sCtx.lineTo(padL + plotW, hy);
+                sCtx.stroke();
+                sCtx.setLineDash([]);
+
+                sCtx.beginPath();
+                sCtx.arc(hx, hy, 5, 0, Math.PI * 2);
+                sCtx.fillStyle = strokeCol;
+                sCtx.fill();
+
+                const eStr = info.energyMeV.toFixed(2).replace('.', ',');
+                const pctInt = Math.round(info.primaryPct);
+                const csInt = Math.round(info.crossSectionPct);
+                const tipText = `${eStr} MeV • ${pctInt}% (σ: ${csInt}%)`;
+
+                sCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                const tw = sCtx.measureText(tipText).width + 14;
+                const tx = Math.min(padL + plotW - tw - 4, Math.max(padL + 4, hx - tw * 0.5));
+                const ty = Math.max(padT + 6, Math.min(padT + plotH - 24, hy - 22));
+                sCtx.fillStyle = 'rgba(2, 6, 23, 0.92)';
+                sCtx.strokeStyle = strokeCol;
+                sCtx.lineWidth = 1;
+                sCtx.beginPath();
+                sCtx.roundRect(tx, ty, tw, 18, 6);
+                sCtx.fill();
+                sCtx.stroke();
+                sCtx.fillStyle = '#f8fafc';
+                sCtx.textAlign = 'left';
+                sCtx.fillText(tipText, tx + 7, ty + 12);
+
+                ogSpecHoverReadout.textContent =
+                    `Năng lượng: ${eStr} MeV • Cường độ / Hồ sơ chính: ${pctInt}% • Tiết diện ²⁴⁹Cf + ⁴⁸Ca tương đối: ${csInt}%`;
+            }
+
+            ogSpecCanvas.addEventListener('mousemove', (e) => {
+                const rect = ogSpecCanvas.getBoundingClientRect();
+                const padL = 46;
+                const padR = 16;
+                const plotW = Math.max(40, rect.width - padL - padR);
+                ogHoverRatio = Math.min(1, Math.max(0, (e.clientX - rect.left - padL) / plotW));
+                drawOgSpectrumChart();
+            });
+
+            window.addEventListener('resize', drawOgSpectrumChart);
+            drawOgSpectrumChart();
+
+
+            // =========================================================================
+            // 4. PHÒNG THÍ NGHIỆM KHOA HỌC HAI CHẾ ĐỘ (#lab)
+            // Chế độ A: Tổng hợp ²⁴⁹Cf + ⁴⁸Ca & Tiết diện (pb) (242–260 MeV)
+            // Chế độ B: Chuỗi phân rã α (²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl) & So sánh Nhóm 18
+            // =========================================================================
+            const btnOgLabModeA = document.getElementById('btnOgLabModeA');
+            const btnOgLabModeB = document.getElementById('btnOgLabModeB');
+            const ogSynthesisPanel = document.getElementById('ogSynthesisPanel');
+            const ogDecayPanel = document.getElementById('ogDecayPanel');
+            const og118LabNoteCard = document.getElementById('og118LabNoteCard');
+            const og118LabLeftTag = document.getElementById('og118LabLeftTag');
+            const og118LabRightTag = document.getElementById('og118LabRightTag');
+
+            const ogChannelSelect = document.getElementById('ogChannelSelect');
+            const ogBeamSlider = document.getElementById('ogBeamSlider');
+            const ogBeamValue = document.getElementById('ogBeamValue');
+            const ogWeeksSlider = document.getElementById('ogWeeksSlider');
+            const ogWeeksValue = document.getElementById('ogWeeksValue');
+            const ogExcitationReadout = document.getElementById('ogExcitationReadout');
+            const ogSurvivalReadout = document.getElementById('ogSurvivalReadout');
+            const ogCrossSectionReadout = document.getElementById('ogCrossSectionReadout');
+            const ogEventsReadout = document.getElementById('ogEventsReadout');
+
+            const ogStepSelect = document.getElementById('ogStepSelect');
+            const ogDecayStepSummary = document.getElementById('ogDecayStepSummary');
+
+            const og118LabCanvas = document.getElementById('og118LabCanvas');
+            const lCtx = og118LabCanvas.getContext('2d');
+            const og118LabWrapper = document.getElementById('og118-lab-wrapper');
+
+            let currentOgLabMode = 'synthesis'; // 'synthesis' | 'decay'
+            let ogChannelKey = '249cf_3n';
+            let ogBeamMeV = 250.5;              // 242 .. 260 MeV
+            let ogIrradWeeks = 4;               // 1 .. 12 tuần
+            let ogStepKey = 'step1';            // 'step1' | 'step2' | 'step3'
+
+            const ogChannelConfigs = {
+                '249cf_3n': {
+                    label: '²⁴⁹Cf + ⁴⁸Ca → ²⁹⁴Og + 3n',
+                    optBeam: 250.5,
+                    baseEStar: 31.8,
+                    peakSigmaPb: 0.85,
+                    widthMeV: 4.2
+                },
+                '249cf_4n': {
+                    label: '²⁴⁹Cf + ⁴⁸Ca → ²⁹³Og + 4n',
+                    optBeam: 256.0,
+                    baseEStar: 36.2,
+                    peakSigmaPb: 0.55,
+                    widthMeV: 4.5
+                },
+                '249cf_2n': {
+                    label: '²⁴⁹Cf + ⁴⁸Ca → ²⁹⁵Og + 2n',
+                    optBeam: 246.0,
+                    baseEStar: 28.0,
+                    peakSigmaPb: 0.62,
+                    widthMeV: 3.6
+                }
+            };
+
+            const ogDecaySteps = {
+                'step1': {
+                    title: '²⁹⁴Og (Z=118) → α (⁴He²⁺) + ²⁹⁰Lv (Z=116) • t₁/₂ ≈ 0,7 ms',
+                    desc: 'Hạt nhân ²⁹⁴Og giải phóng hạt alpha (E_α ≈ 11,65 MeV) chuyển sang ²⁹⁰Lv, tiếp tục chuỗi tới ²⁸⁶Fl.',
+                    activeIdx: 0,
+                    nodes: [
+                        { id: '²⁹⁴Og', sub: 'Z=118 • ~0,7 ms', col: '#a855f7' },
+                        { id: '²⁹⁰Lv', sub: 'Z=116 • α', col: '#06b6d4' },
+                        { id: '²⁸⁶Fl', sub: 'Z=114 • SF/α', col: '#10b981' }
+                    ]
+                },
+                'step2': {
+                    title: '²⁹⁰Lv (Z=116) → α (⁴He²⁺) + ²⁸⁶Fl (Z=114)',
+                    desc: 'Hạt nhân con ²⁹⁰Lv tiếp tục phát hạt alpha tạo ra ²⁸⁶Fl ở vùng Z = 114.',
+                    activeIdx: 1,
+                    nodes: [
+                        { id: '²⁹⁴Og', sub: 'Z=118 • ~0,7 ms', col: '#a855f7' },
+                        { id: '²⁹⁰Lv', sub: 'Z=116 • α', col: '#06b6d4' },
+                        { id: '²⁸⁶Fl', sub: 'Z=114 • SF/α', col: '#10b981' }
+                    ]
+                },
+                'step3': {
+                    title: '²⁸⁶Fl (Z=114) → Phân hạch tự phát (SF) / α',
+                    desc: 'Chặng cuối của chuỗi tiêu biểu: ²⁸⁶Fl phân hạch tự phát (SF) hoặc phân rã alpha tiếp theo.',
+                    activeIdx: 2,
+                    nodes: [
+                        { id: '²⁹⁴Og', sub: 'Z=118 • ~0,7 ms', col: '#a855f7' },
+                        { id: '²⁹⁰Lv', sub: 'Z=116 • α', col: '#06b6d4' },
+                        { id: '²⁸⁶Fl', sub: 'Z=114 • SF/α', col: '#10b981' }
+                    ]
+                }
+            };
+
+            function computeOgSynthesisMetrics() {
+                const cfg = ogChannelConfigs[ogChannelKey];
+                const deltaE = ogBeamMeV - cfg.optBeam;
+                const eStar = Math.max(22.0, cfg.baseEStar + deltaE * 0.82);
+                const gauss = Math.exp(-Math.pow(deltaE / cfg.widthMeV, 2));
+                const sigmaPb = Math.max(0.05, cfg.peakSigmaPb * gauss);
+                const survExp = (-18.4 - Math.max(0, eStar - cfg.baseEStar) * 0.16).toFixed(1);
+                const expectedEvents = sigmaPb * 1.24 * ogIrradWeeks;
+                return { cfg, eStar, sigmaPb, survExp, expectedEvents, gauss };
+            }
+
+            function updateOg118LabReadouts() {
+                ogBeamValue.textContent = `${ogBeamMeV.toFixed(1).replace('.', ',')} MeV`;
+                ogWeeksValue.textContent = `${ogIrradWeeks} tuần`;
+                const syn = computeOgSynthesisMetrics();
+                ogExcitationReadout.textContent = `~${syn.eStar.toFixed(1).replace('.', ',')} MeV`;
+                ogSurvivalReadout.textContent = `~10^(${syn.survExp.replace('.', ',')})`;
+                ogCrossSectionReadout.textContent = `~${syn.sigmaPb.toFixed(2).replace('.', ',')} pb`;
+                ogEventsReadout.textContent = `~${syn.expectedEvents.toFixed(1).replace('.', ',')} sự kiện / ${ogIrradWeeks} tuần`;
+
+                const st = ogDecaySteps[ogStepKey] || ogDecaySteps['step1'];
+                ogDecayStepSummary.innerHTML = `<div class="text-cyan-300 font-bold">${st.title}</div><div class="text-[11px] text-slate-300 font-sans">${st.desc}</div>`;
+            }
+
+            btnOgLabModeA.addEventListener('click', () => {
+                currentOgLabMode = 'synthesis';
+                btnOgLabModeA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-purple-400 text-slate-950 shadow-og-violet transition-all cursor-pointer';
+                btnOgLabModeB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer';
+                ogSynthesisPanel.classList.remove('hidden');
+                ogDecayPanel.classList.add('hidden');
+                og118LabNoteCard.innerHTML = '<strong class="text-purple-300">Phản ứng ²⁴⁹Cf + ⁴⁸Ca:</strong> Chùm ion <span class="font-mono text-cyan-300">⁴⁸Ca</span> bắn phá bia <span class="font-mono text-amber-300">²⁴⁹Cf</span> tạo hạt nhân hợp thành kích thích <span class="font-mono text-purple-300">²⁹⁷Og*</span>; kênh bốc hơi neutron tạo <span class="font-mono text-emerald-300">²⁹⁴Og</span> có tiết diện siêu nhỏ (~0,5–1,5 pb) ở vùng năng lượng tối ưu.';
+                og118LabLeftTag.textContent = 'CHẾ ĐỘ A: TỔNG HỢP ²⁴⁹Cf + ⁴⁸Ca & TIẾT DIỆN (pb)';
+                og118LabLeftTag.className = 'text-purple-300';
+                og118LabRightTag.textContent = 'E_chùm: 242–260 MeV • ~0,5–1,5 pb';
+            });
+
+            btnOgLabModeB.addEventListener('click', () => {
+                currentOgLabMode = 'decay';
+                btnOgLabModeB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-cyan-400 text-slate-950 shadow-og-cyan transition-all cursor-pointer';
+                btnOgLabModeA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-purple-300 hover:text-white transition-all cursor-pointer';
+                ogDecayPanel.classList.remove('hidden');
+                ogSynthesisPanel.classList.add('hidden');
+                og118LabNoteCard.innerHTML = '<strong class="text-cyan-300">Chuỗi phân rã α &amp; Nhóm 18:</strong> Phân rã alpha liên tiếp <span class="font-mono text-purple-300">²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl</span> giúp nhận diện từng nguyên tử sinh ra, đồng thời đối chiếu sự biến đổi từ khí hiếm nhẹ sang tính chất tương đối tính mạnh của <span class="font-mono text-emerald-300">Og</span> ở cuối Nhóm 18.';
+                og118LabLeftTag.textContent = 'CHẾ ĐỘ B: CHUỖI PHÂN RÃ α (²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl) & SO SÁNH NHÓM 18';
+                og118LabLeftTag.className = 'text-cyan-300';
+                og118LabRightTag.textContent = 't₁/₂ ≈ 0,7 ms • He → Og';
+            });
+
+            ogChannelSelect.addEventListener('change', (e) => {
+                ogChannelKey = e.target.value;
+                ogBeamMeV = ogChannelConfigs[ogChannelKey].optBeam;
+                ogBeamSlider.value = ogBeamMeV;
+                updateOg118LabReadouts();
+            });
+
+            ogBeamSlider.addEventListener('input', (e) => {
+                ogBeamMeV = parseFloat(e.target.value);
+                updateOg118LabReadouts();
+            });
+
+            ogWeeksSlider.addEventListener('input', (e) => {
+                ogIrradWeeks = parseInt(e.target.value, 10);
+                updateOg118LabReadouts();
+            });
+
+            ogStepSelect.addEventListener('change', (e) => {
+                ogStepKey = e.target.value;
+                updateOg118LabReadouts();
+            });
+
+            function resizeOg118LabCanvas() {
+                const rect = og118LabWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                og118LabCanvas.width = rect.width * dpr;
+                og118LabCanvas.height = rect.height * dpr;
+                lCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeOg118LabCanvas);
+            resizeOg118LabCanvas();
+
+            function renderOg118Lab(timestamp) {
+                const dpr = window.devicePixelRatio || 1;
+                const width = og118LabCanvas.width / dpr;
+                const height = og118LabCanvas.height / dpr;
+                if (width === 0 || height === 0) {
+                    requestAnimationFrame(renderOg118Lab);
+                    return;
+                }
+
+                lCtx.clearRect(0, 0, width, height);
+
+                const padX = 24;
+                const topY = 24;
+                const boxW = Math.max(160, width - padX * 2);
+                const boxH = Math.max(160, height - 105);
+
+                if (currentOgLabMode === 'synthesis') {
+                    const syn = computeOgSynthesisMetrics();
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(168, 85, 247, 0.45)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    const laneY = topY + boxH * 0.34;
+                    const startX = padX + 34;
+                    const targetX = padX + boxW * 0.48;
+                    const detX = padX + boxW - 38;
+
+                    lCtx.strokeStyle = 'rgba(148, 163, 184, 0.28)';
+                    lCtx.lineWidth = 8;
+                    lCtx.beginPath();
+                    lCtx.moveTo(startX, laneY);
+                    lCtx.lineTo(detX, laneY);
+                    lCtx.stroke();
+
+                    lCtx.fillStyle = 'rgba(245, 158, 11, 0.35)';
+                    lCtx.strokeStyle = '#f59e0b';
+                    lCtx.lineWidth = 2;
+                    lCtx.fillRect(targetX - 5, laneY - 24, 10, 48);
+                    lCtx.strokeRect(targetX - 5, laneY - 24, 10, 48);
+                    lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'center';
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText('Bia ²⁴⁹Cf', targetX, laneY - 30);
+
+                    lCtx.fillStyle = 'rgba(16, 185, 129, 0.35)';
+                    lCtx.strokeStyle = '#10b981';
+                    lCtx.fillRect(detX - 6, laneY - 22, 12, 44);
+                    lCtx.strokeRect(detX - 6, laneY - 22, 12, 44);
+                    lCtx.fillStyle = '#a7f3d0';
+                    lCtx.fillText('Đầu dò Og', detX, laneY - 28);
+
+                    const speedFactor = 0.0010 + ((ogBeamMeV - 242) / 18) * 0.0016;
+                    for (let i = 0; i < 5; i++) {
+                        const prog = ((timestamp * speedFactor + i * 0.2) % 1);
+                        const ix = startX + prog * (targetX - startX);
+                        lCtx.beginPath();
+                        lCtx.arc(ix, laneY, 3.8, 0, Math.PI * 2);
+                        lCtx.fillStyle = '#67e8f9';
+                        lCtx.fill();
+                    }
+
+                    const recProg = ((timestamp * 0.0009) % 1);
+                    const rx = targetX + recProg * (detX - targetX);
+                    lCtx.beginPath();
+                    lCtx.arc(rx, laneY, 4.5 + syn.gauss * 3.5, 0, Math.PI * 2);
+                    lCtx.fillStyle = syn.gauss > 0.45 ? '#a7f3d0' : '#64748b';
+                    lCtx.fill();
+
+                    const barX = padX + 22;
+                    const barW = boxW - 44;
+                    const barY = topY + boxH * 0.72;
+                    lCtx.textAlign = 'left';
+                    lCtx.font = '10px "JetBrains Mono", monospace';
+                    lCtx.fillStyle = '#cbd5e1';
+                    lCtx.fillText(`Hiệu suất kênh hợp hạch: ${Math.round(syn.gauss * 100)}% • Tiết diện σ ≈ ${syn.sigmaPb.toFixed(2).replace('.', ',')} pb`, barX, barY - 8);
+
+                    lCtx.fillStyle = 'rgba(30, 41, 59, 0.9)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(barX, barY, barW, 12, 6);
+                    lCtx.fill();
+
+                    lCtx.fillStyle = syn.gauss > 0.6 ? '#34d399' : (syn.gauss > 0.25 ? '#c084fc' : '#22d3ee');
+                    lCtx.beginPath();
+                    lCtx.roundRect(barX, barY, Math.max(6, syn.gauss * barW), 12, 6);
+                    lCtx.fill();
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.fillStyle = '#e9d5ff';
+                    lCtx.fillText(
+                        `KÊNH: ${syn.cfg.label} • E_chùm = ${ogBeamMeV.toFixed(1).replace('.', ',')} MeV`,
+                        padX,
+                        topY + boxH + 22
+                    );
+                    lCtx.fillStyle = '#67e8f9';
+                    lCtx.fillText(
+                        `E* ≈ ${syn.eStar.toFixed(1).replace('.', ',')} MeV • σ ≈ ${syn.sigmaPb.toFixed(2).replace('.', ',')} pb • ~${syn.expectedEvents.toFixed(1).replace('.', ',')} SỰ KIỆN / ${ogIrradWeeks} TUẦN`,
+                        padX,
+                        topY + boxH + 38
+                    );
+                } else {
+                    const st = ogDecaySteps[ogStepKey] || ogDecaySteps['step1'];
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(6, 182, 212, 0.45)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    const colX = padX + 24;
+                    const colW = boxW - 48;
+                    const nodeY = topY + boxH * 0.42;
+                    const stepW = colW / st.nodes.length;
+
+                    st.nodes.forEach((nd, idx) => {
+                        const sx = colX + idx * stepW + stepW * 0.5;
+                        const isFocus = idx === st.activeIdx;
+
+                        if (idx < st.nodes.length - 1) {
+                            lCtx.strokeStyle = 'rgba(16, 185, 129, 0.65)';
+                            lCtx.lineWidth = 2;
+                            lCtx.beginPath();
+                            lCtx.moveTo(sx + 22, nodeY);
+                            lCtx.lineTo(sx + stepW - 22, nodeY);
+                            lCtx.stroke();
+
+                            lCtx.font = 'bold 9px "JetBrains Mono", monospace';
+                            lCtx.textAlign = 'center';
+                            lCtx.fillStyle = '#a7f3d0';
+                            lCtx.fillText('α (⁴He²⁺)', sx + stepW * 0.5, nodeY - 10);
+                        }
+
+                        lCtx.beginPath();
+                        lCtx.arc(sx, nodeY, isFocus ? 23 : 19, 0, Math.PI * 2);
+                        lCtx.fillStyle = isFocus ? 'rgba(88, 28, 135, 0.45)' : 'rgba(30, 41, 59, 0.95)';
+                        lCtx.strokeStyle = isFocus ? '#f8fafc' : nd.col;
+                        lCtx.lineWidth = isFocus ? 3 : 2.2;
+                        lCtx.fill();
+                        lCtx.stroke();
+
+                        lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                        lCtx.textAlign = 'center';
+                        lCtx.fillStyle = '#ffffff';
+                        lCtx.fillText(nd.id, sx, nodeY + 3);
+
+                        lCtx.font = '9px "JetBrains Mono", monospace';
+                        lCtx.fillStyle = '#cbd5e1';
+                        lCtx.fillText(nd.sub, sx, nodeY + 34);
+                    });
+
+                    const pulseX = colX + ((timestamp * 0.00055) % 1) * colW;
+                    lCtx.beginPath();
+                    lCtx.arc(pulseX, nodeY, 4, 0, Math.PI * 2);
+                    lCtx.fillStyle = '#a7f3d0';
+                    lCtx.fill();
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#a7f3d0';
+                    lCtx.fillText(
+                        'CHUỖI PHÂN RÃ ALPHA: ²⁹⁴Og → ²⁹⁰Lv → ²⁸⁶Fl',
+                        padX,
+                        topY + boxH + 22
+                    );
+                    lCtx.fillStyle = '#67e8f9';
+                    lCtx.fillText(
+                        'NHÓM 18: [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶ • TÁCH SPIN–QUỸ ĐẠO MẠNH',
+                        padX,
+                        topY + boxH + 38
+                    );
+                }
+
+                requestAnimationFrame(renderOg118Lab);
+            }
+
+            updateOg118LabReadouts();
+            requestAnimationFrame(renderOg118Lab);
+
+
+            // =========================================================================
+            // 5. BÀI TRẮC NGHIỆM 3 CÂU HỎI VỀ OGANESSON (Og - 118) (#quiz)
+            // =========================================================================
+            const og118QuizQuestions = [
+                {
+                    question: '1. Oganesson (Og) có số hiệu nguyên tử, vị trí và cấu hình electron dự đoán nào?',
+                    options: [
+                        'Z = 118, cuối Chu kỳ 7, Nhóm 18, cấu hình dự đoán [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶ (7 lớp: 2, 8, 18, 32, 32, 18, 8)',
+                        'Z = 118, Chu kỳ 7, Nhóm 17, cấu hình [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁵',
+                        'Z = 116, Chu kỳ 7, Nhóm 16, cấu hình [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁴'
+                    ],
+                    correct: 0,
+                    explanation: 'Chính xác! Oganesson có Z = 118, là nguyên tố nặng nhất được biết trên bảng tuần hoàn, nằm ở cuối Chu kỳ 7, Nhóm 18 với cấu hình dự đoán [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶ (phân bố 7 lớp 2, 8, 18, 32, 32, 18, 8).'
+                },
+                {
+                    question: '2. Đồng vị chính ²⁹⁴Og có chu kỳ bán rã xấp xỉ bao nhiêu và được tổng hợp qua phản ứng nào?',
+                    options: [
+                        't₁/₂ ≈ 0,7 ms, phân rã alpha (α) & phân hạch tự phát (SF), tổng hợp qua ²⁴⁹Cf + ⁴⁸Ca (tên oganesson phê chuẩn 28/11/2016)',
+                        't₁/₂ ≈ 4,5 tỷ năm, phân rã beta trừ, tổng hợp từ ²³⁸U + n',
+                        't₁/₂ ≈ 12 phút, chỉ phân rã bắt electron, tổng hợp từ ¹⁹⁷Au + ⁴He'
+                    ],
+                    correct: 0,
+                    explanation: 'Đúng vậy! Đồng vị chính ²⁹⁴Og (118 proton + 176 neutron) có chu kỳ bán rã khoảng ~0,7 ms, phân rã alpha (tạo ²⁹⁰Lv) và phân hạch tự phát, được tổng hợp qua phản ứng ²⁴⁹Cf + ⁴⁸Ca tại FLNR JINR Dubna & LLNL và phê chuẩn tên oganesson ngày 28/11/2016 vinh danh Yuri Oganessian.'
+                },
+                {
+                    question: '3. Hiệu ứng tương đối tính và tương tác spin–quỹ đạo ảnh hưởng thế nào đến Og trong Nhóm 18?',
+                    options: [
+                        'Tạo sự tách spin–quỹ đạo lớn ở phân lớp 7p (7p₁/₂ và 7p₃/₂), làm mờ ranh giới lớp vỏ và khiến các mô hình dự đoán độ phân cực cao cùng xu hướng rắn (~52 °C)',
+                        'Làm triệt tiêu hoàn toàn hiệu ứng tương đối tính khiến Og trơ hơn cả He',
+                        'Biến Og thành nguyên tố phóng xạ bền vững hàng triệu năm'
+                    ],
+                    correct: 0,
+                    explanation: 'Tuyệt vời! Tương tác spin–quỹ đạo mạnh và hiệu ứng tương đối tính ở Z = 118 làm tách mức 7p₁/₂ và 7p₃/₂, làm mờ ranh giới lớp vỏ và khiến các tính toán dự đoán Og có độ phân cực lớn cùng xu hướng chất rắn (~325 K / ~52 °C) khác biệt so với khí hiếm nhẹ hơn.'
+                }
+            ];
+
+            const og118QuizContainer = document.getElementById('og118QuizContainer');
+            const og118QuizScore = document.getElementById('og118QuizScore');
+            const resetOg118QuizBtn = document.getElementById('resetOg118QuizBtn');
+            let og118UserAnswers = [null, null, null];
+
+            function renderOg118Quiz() {
+                og118QuizContainer.innerHTML = '';
+                let score = 0;
+                og118UserAnswers.forEach((ans, idx) => {
+                    if (ans === og118QuizQuestions[idx].correct) score++;
+                });
+                og118QuizScore.textContent = `${score} / 3`;
+
+                og118QuizQuestions.forEach((q, qIdx) => {
+                    const card = document.createElement('div');
+                    card.className = 'p-5 rounded-2xl bg-slate-950/90 border border-slate-800 flex flex-col justify-between space-y-4';
+
+                    const title = document.createElement('h4');
+                    title.className = 'font-bold text-white text-sm sm:text-base leading-snug';
+                    title.textContent = q.question;
+                    card.appendChild(title);
+
+                    const optsBox = document.createElement('div');
+                    optsBox.className = 'space-y-2';
+
+                    q.options.forEach((optText, oIdx) => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        const chosen = og118UserAnswers[qIdx];
+                        const answered = chosen !== null;
+
+                        let cls = 'w-full text-left p-3 rounded-xl border text-xs sm:text-sm transition-all cursor-pointer ';
+                        if (!answered) {
+                            cls += 'bg-slate-900/90 border-slate-800 hover:border-purple-400/60 text-slate-200';
+                        } else if (oIdx === q.correct) {
+                            cls += 'bg-emerald-950/75 border-emerald-400 text-emerald-200 font-semibold';
+                        } else if (oIdx === chosen) {
+                            cls += 'bg-rose-950/75 border-rose-500 text-rose-200';
+                        } else {
+                            cls += 'bg-slate-900/40 border-slate-800/60 text-slate-500';
+                        }
+
+                        btn.className = cls;
+                        btn.textContent = optText;
+                        btn.disabled = answered;
+                        btn.addEventListener('click', () => {
+                            og118UserAnswers[qIdx] = oIdx;
+                            renderOg118Quiz();
+                        });
+                        optsBox.appendChild(btn);
+                    });
+
+                    card.appendChild(optsBox);
+
+                    const fb = document.createElement('div');
+                    if (og118UserAnswers[qIdx] !== null) {
+                        const ok = og118UserAnswers[qIdx] === q.correct;
+                        fb.className = `p-3 rounded-xl text-xs leading-relaxed ${
+                            ok
+                                ? 'bg-emerald-500/10 border border-emerald-500/30 text-emerald-300'
+                                : 'bg-rose-500/10 border border-rose-500/30 text-rose-300'
+                        }`;
+                        fb.innerHTML = `<strong>${ok ? 'Chính xác!' : 'Chưa đúng!'}</strong> ${q.explanation}`;
+                    } else {
+                        fb.className = 'text-[11px] font-mono text-slate-500';
+                        fb.textContent = 'Nhấp vào một đáp án để kiểm tra kết quả và xem giải thích.';
+                    }
+                    card.appendChild(fb);
+
+                    og118QuizContainer.appendChild(card);
+                });
+            }
+
+            resetOg118QuizBtn.addEventListener('click', () => {
+                og118UserAnswers = [null, null, null];
+                renderOg118Quiz();
+            });
+
+            renderOg118Quiz();
+        });
+    </script>
+</body>
+</html>
